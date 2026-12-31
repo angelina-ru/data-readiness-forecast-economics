@@ -1,0 +1,38 @@
+\begin{table}[h]
+\caption{Folds in which each candidate survived the reduction, out of five}\label{tab:selection-frequency}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lcccccc}
+\toprule%
+Candidate & primary: strict & primary: with & primary: without & full pool: strict & full pool: with & full pool: without \\
+\midrule
+\multicolumn{7}{l}{\textit{Calendar}} \\
+Month$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+frac\_autumn$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+frac\_spring$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+frac\_summer$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+frac\_winter$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+profile\_share$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+year\_num & --- & --- & --- & 0 & 0 & 0 \\
+\multicolumn{7}{l}{\textit{Settlement record}} \\
+Periodlength (days)$^{\dagger}$ & 5 & 5 & 5 & 5 & 5 & 5 \\
+Prev\_Periodlength (days) & 5 & 3 & 5 & 5 & 4 & 5 \\
+balanced\_per\_day & --- & 5 & --- & --- & 5 & --- \\
+prev\_balanced\_per\_day & --- & 4 & 1 & --- & 4 & 1 \\
+prev\_billing\_per\_day & 5 & 5 & 5 & 5 & 5 & 5 \\
+prev\_esq\_per\_day & --- & 0 & 1 & --- & 0 & 1 \\
+\multicolumn{7}{l}{\textit{Weather}} \\
+Sunshine Duration (min/day) & 0 & 0 & 0 & 0 & 0 & 0 \\
+Temperature ($^{\circ}$C)\_max & 0 & 0 & 0 & 0 & 0 & 0 \\
+Temperature ($^{\circ}$C)\_mean & 1 & 0 & 0 & 1 & 0 & 0 \\
+Temperature ($^{\circ}$C)\_min & 0 & 0 & 0 & 0 & 0 & 0 \\
+Temperature ($^{\circ}$C)\_std & 2 & 0 & 1 & 2 & 0 & 1 \\
+\multicolumn{7}{l}{\textit{Market price}} \\
+Day Ahead Price [EUR/kWh] & 0 & 0 & 0 & 0 & 0 & 0 \\
+\multicolumn{7}{l}{\textit{Regional statistics}} \\
+Weighted GDP [Millions EUR] & --- & --- & --- & 0 & 0 & 0 \\
+Weighted Number of companies & --- & --- & --- & 0 & 0 & 0 \\
+Weighted Population & --- & --- & --- & 0 & 0 & 0 \\
+Weighted Rate of unemployment [\%] & --- & --- & --- & 0 & 0 & 0 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: The reduction is fitted inside each fold on its training years alone and is told nothing about where a candidate came from. A dash marks a candidate absent from that pool rather than one the reduction rejected: the primary pool excludes covariates taking a single value per calendar year, which the full pool admits. $\dagger$ marks the structural columns, which are carried regardless of their rank. The month of the period end is among them, and each of its twelve indicators scores below every other candidate of the primary pool in all three arms; in the full pool only the covariates taking a single value per calendar year score lower. Its count of five therefore records that it was never eligible to be dropped, not that it was strongly selected.}
+\end{table}

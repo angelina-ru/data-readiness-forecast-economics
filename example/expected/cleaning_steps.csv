@@ -1,0 +1,12 @@
+Step,Records,Removed
+raw extract,2120,0
+partial application year removed,1833,287
+"raw, excluding the partial year",1833,0
+deduplicated,1701,132
+billed amount above zero,1667,34
+balanced amount above threshold,1639,28
+sign of settled amount consistent,1589,50
+implausible single record removed,1588,1
+settlement period at most 500 days,1584,4
+preceding period available,1284,300
+settled within 2019 to 2023,1261,23

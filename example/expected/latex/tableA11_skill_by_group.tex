@@ -1,0 +1,27 @@
+\begin{table}[h]
+\caption{Skill by size of the customer, covered part of the settlement period and load profile class}\label{tab:skill-by-group}
+\setlength{\tabcolsep}{1pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l rr r rrrr}
+\toprule%
+ & \multicolumn{2}{c}{Share (\%)} & Profile & \multicolumn{4}{c}{MAE skill (years with a positive skill)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){5-8}
+Group & Records & Volume & sMAPE & LGBM & RF & DNN & Recalibrated \\
+\midrule
+\multicolumn{8}{l}{\textit{Allocated quantity of a whole year}} \\
+Up to 445 kWh & 20.1 & 4.3 & 24.4 & $-1.475$ (0) & $-0.875$ (0) & $-5.521$ (0) & $-0.650$ (0) \\
+445 to 889 kWh & 20.0 & 8.1 & 23.5 & $-0.454$ (0) & $-0.492$ (1) & $-2.240$ (0) & $-0.196$ (0) \\
+889 to 1\,614 kWh & 20.0 & 15.8 & 23.5 & $-0.305$ (0) & $-0.489$ (0) & $-1.549$ (0) & $-0.016$ (1) \\
+1\,614 to 3\,652 kWh & 20.0 & 26.5 & 25.3 & $-0.373$ (0) & $-0.472$ (0) & $-1.817$ (0) & $-0.014$ (1) \\
+3\,652 to 54\,674 kWh & 19.0 & 42.3 & 23.7 & $-0.876$ (0) & $-0.797$ (0) & $-2.281$ (0) & $+0.048$ (5) \\
+Above 54\,674 kWh & 1.0 & 3.0 & 22.2 & $-1.358$ (1) & $-2.050$ (0) & $-2.701$ (0) & $+0.043$ (3) \\[0.4em]
+\multicolumn{8}{l}{\textit{Share of the period in the year it ends in}} \\
+0 to 0.25 & 23.6 & 23.3 & 25.0 & $-0.767$ (0) & $-1.048$ (1) & $-1.735$ (0) & $+0.029$ (4) \\
+0.25 to 0.5 & 24.9 & 29.2 & 24.9 & $-0.679$ (1) & $-0.556$ (0) & $-2.285$ (0) & $-0.054$ (1) \\
+0.5 to 0.75 & 25.0 & 23.2 & 22.7 & $-0.428$ (1) & $-0.311$ (1) & $-2.606$ (0) & $-0.023$ (2) \\
+0.75 to 0.95 & 18.2 & 18.1 & 24.2 & $-0.628$ (1) & $-0.568$ (1) & $-2.017$ (0) & $-0.042$ (2) \\
+0.95 or more, whole year & 3.7 & 4.4 & 19.3 & $-1.120$ (0) & $-1.438$ (0) & $-2.895$ (0) & $-0.033$ (2) \\
+0.95 or more, shorter & 4.6 & 1.9 & 25.0 & $-1.063$ (0) & $-1.527$ (0) & $-2.655$ (0) & $-0.311$ (0) \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Stage 1 with the allocated quantity available, all five held-out years together. Recalibrated is the recalibrated allocation. The size is the allocated quantity divided by the share of the household profile that falls in the period, so that it does not depend on the month of the reading. The quantities of a record cover its period from 1 January of the year it ends in. Periods that lie almost entirely in that year are split at a length of 350 days.}
+\end{table}

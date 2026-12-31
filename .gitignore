@@ -1,0 +1,21 @@
+# Data and results stay local; data/README.md describes every file.
+/data/*
+!/data/README.md
+/local/
+/outputs/
+.env
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

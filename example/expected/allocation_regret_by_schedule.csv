@@ -1,0 +1,5 @@
+Schedule,Difference [EUR],Difference [million EUR],Sign,Records priced
+"monthly, equal, 21 to 4 months ahead",743.59639174,0.00074359639174,positive,1261
+front-loaded,728.614817073,0.000728614817073,positive,1261
+"window shifted earlier, 24 to 7",738.76339559,0.00073876339559,positive,1261
+"window shifted later, 18 to 1",719.082650447,0.000719082650447,positive,1261

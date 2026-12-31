@@ -1,0 +1,25 @@
+\begin{table}[h]
+\caption{Marginal return to training data at full sample size}\label{tab:learning-curve}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l c rcrc r}
+\toprule%
+ & Folds at or & \multicolumn{2}{c}{Gap} & \multicolumn{2}{c}{Gain per doubling} & Data multiplier \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6}
+Model & past the profile & Median & Range & Median & Range & ($\log_{10}$) \\
+\midrule
+\multicolumn{7}{l}{\textit{Arm: With (allocation available)}} \\
+DNN & 0 of 5 & 53.06 & 48.14 to 84.57 & 3.50 & $-6.96$ to 14.94 & 3.8 \\
+LGBM & 0 of 5 & 7.49 & 1.47 to 51.55 & 4.58 & 0.03 to 13.58 & 0.4 \\
+RF & 0 of 5 & 6.81 & 0.39 to 38.32 & 5.77 & 3.07 to 11.08 & 0.3 \\[0.4em]
+\multicolumn{7}{l}{\textit{Arm: Without (allocation removed)}} \\
+DNN & 0 of 5 & 58.52 & 47.95 to 86.43 & 7.14 & $-2.64$ to 16.74 & 2.5 \\
+LGBM & 0 of 5 & 11.11 & 4.05 to 51.55 & 4.58 & 0.03 to 12.22 & 0.5 \\
+RF & 0 of 5 & 10.75 & 2.90 to 44.47 & 5.32 & 2.69 to 10.34 & 0.5 \\[0.4em]
+\multicolumn{7}{l}{\textit{Arm: Strict (allocation and lags removed)}} \\
+DNN & 0 of 5 & 58.00 & 50.52 to 83.03 & 5.74 & $-2.91$ to 17.30 & 2.7 \\
+LGBM & 0 of 5 & 13.17 & 3.58 to 51.55 & 5.24 & 0.03 to 11.94 & 0.5 \\
+RF & 0 of 5 & 15.24 & 3.15 to 44.10 & 5.58 & 2.85 to 10.20 & 0.8 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: The gap and the gain are in sMAPE points; both are medians across the five held-out years, with the lowest and the highest value over years and repeated samples beside them. The data multiplier extrapolates the gain measured over the last doubling to the remaining gap and is a heuristic. It is the median of the fold-wise multipliers and is deliberately not the multiplier computed from the columns beside it: a multiplier is a ratio, and the median of a set of ratios is not the ratio of their medians. It is formed only over the folds in which a gap remains and the last doubling still gained, so where most folds already match the standard load profile or no longer gain the figure rests on few of them; a dash means that there is none. Throughout it is an order of magnitude rather than a forecast, since it applies a locally fitted slope far outside the range that produced it. The curve is reported for the models measured in all five folds, DNN, LGBM and RF.}
+\end{table}

@@ -1,0 +1,29 @@
+Schedule,Years left out,Difference [million EUR]
+"monthly, equal, 21 to 4 months ahead",none,0.00074359639174
+"monthly, equal, 21 to 4 months ahead",2019,0.000735853593951
+"monthly, equal, 21 to 4 months ahead",2020,0.000714211193714
+"monthly, equal, 21 to 4 months ahead",2021,0.000870706310961
+"monthly, equal, 21 to 4 months ahead",2022,-0.000229436682736
+"monthly, equal, 21 to 4 months ahead",2023,0.000883051151069
+"monthly, equal, 21 to 4 months ahead",2022 and 2023,-8.99819234063e-05
+front-loaded,none,0.000728614817073
+front-loaded,2019,0.000704915651496
+front-loaded,2020,0.000700370733315
+front-loaded,2021,0.000854291775523
+front-loaded,2022,-0.000254362440362
+front-loaded,2023,0.000909243548318
+front-loaded,2022 and 2023,-7.3733709116e-05
+"window shifted earlier, 24 to 7",none,0.00073876339559
+"window shifted earlier, 24 to 7",2019,0.000713178919581
+"window shifted earlier, 24 to 7",2020,0.000720499197102
+"window shifted earlier, 24 to 7",2021,0.000864273976141
+"window shifted earlier, 24 to 7",2022,-0.000250280108279
+"window shifted earlier, 24 to 7",2023,0.000907381597813
+"window shifted earlier, 24 to 7",2022 and 2023,-8.16619060552e-05
+"window shifted later, 18 to 1",none,0.000719082650447
+"window shifted later, 18 to 1",2019,0.000725004126667
+"window shifted later, 18 to 1",2020,0.000682889827866
+"window shifted later, 18 to 1",2021,0.000847956143446
+"window shifted later, 18 to 1",2022,-0.000210812074281
+"window shifted later, 18 to 1",2023,0.000831292578089
+"window shifted later, 18 to 1",2022 and 2023,-9.86021466383e-05

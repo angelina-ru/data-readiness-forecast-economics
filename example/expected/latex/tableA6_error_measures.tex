@@ -1,0 +1,25 @@
+\begin{table}[h]
+\caption{Error measures of the profile, simple forecasts and the models}\label{tab:error-measures}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l rrrr rr r}
+\toprule%
+ & \multicolumn{4}{c}{Absolute error} & \multicolumn{2}{c}{Squared error} & Volume \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-7}
+Forecast & MAE & Skill & WAPE & sMAPE & RMSE & Skill & deviation \\
+\midrule
+Standard load profile & 220.0 & $+0.000$ & 23.9 & 23.83 & 387 & $+0.000$ & $-0.3$ \\[0.4em]
+Persistence & 237.0 & $-0.070$ & 26.5 & 29.46 & 442 & $-0.097$ & $-0.8$ \\
+Persistence by length & 1\,192.6 & $-4.420$ & 129.6 & 32.04 & 11\,823 & $-27.146$ & $+88.9$ \\
+Recalibrated allocation & 221.8 & $-0.032$ & 24.1 & 29.34 & 368 & $+0.045$ & $+0.0$ \\[0.4em]
+LGBM & 296.7 & $-0.461$ & 32.7 & 29.96 & 692 & $-0.789$ & $-19.5$ \\
+RF & 303.9 & $-0.381$ & 33.0 & 32.59 & 707 & $-0.932$ & $-19.0$ \\
+DNN & 672.1 & $-2.074$ & 75.3 & 80.16 & 1\,246 & $-1.816$ & $-44.8$ \\
+XGB & 238.1 & $-0.071$ & 26.2 & 26.38 & 490 & $-0.196$ & $-5.7$ \\
+kNN & 297.3 & $-0.386$ & 32.8 & 31.66 & 733 & $-0.672$ & $-17.3$ \\
+DT & 302.3 & $-0.472$ & 33.0 & 32.30 & 662 & $-0.668$ & $-9.4$ \\
+SVR & 246.5 & $-0.058$ & 26.7 & 28.86 & 510 & $-0.118$ & $-2.7$ \\
+LR & 235.5 & $-0.139$ & 26.5 & 27.23 & 475 & $-0.273$ & $-2.5$ \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Models of stage 1 with the allocated quantity available. MAE and RMSE are in kilowatt hours, WAPE, sMAPE and the volume deviation in per cent. Values are the median across the five held-out years, except the volume deviation, which compares the volumes of all years together. Quantities refer to the part of a settlement period in the year it ends in. WAPE is the sum of the absolute errors over the metered volume. Persistence repeats the metered quantity of the preceding period, once unchanged and once as a daily rate over the length of the current period; the recalibrated allocation is a straight line in the allocated quantity, fitted on the training years.}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[h]
+\caption{Cost of each forecast scenario under the settlement mechanism}\label{tab:cost-by-scenario}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l cc ccc ccc}
+\toprule%
+ & & Volume dev. & \multicolumn{3}{c}{Costs (MEUR)} & \multicolumn{3}{c}{Ranks} \\
+\cmidrule(lr){4-6} \cmidrule(lr){7-9}
+Scenario & sMAPE & (GWh) & Total & Regret & Mis-proc. & Acc. & Cost & Mis-proc. \\
+\midrule
+SLP & 23.83 & $-0.0$ & 0.094 & $+0.001$ & 0.012 & 1 & 1 & 1 \\
+XGB & 26.38 & $-0.1$ & 0.097 & $+0.004$ & 0.014 & 2 & 4 & 2 \\
+LR & 27.23 & $-0.0$ & 0.094 & $+0.001$ & 0.015 & 3 & 2 & 3 \\
+SVR & 28.86 & $-0.0$ & 0.095 & $+0.002$ & 0.016 & 4 & 3 & 4 \\
+LGBM & 29.96 & $-0.2$ & 0.103 & $+0.010$ & 0.017 & 5 & 7 & 5 \\
+kNN & 31.66 & $-0.2$ & 0.100 & $+0.007$ & 0.017 & 6 & 6 & 6 \\
+DT & 32.30 & $-0.1$ & 0.099 & $+0.006$ & 0.018 & 7 & 5 & 7 \\
+RF & 32.59 & $-0.2$ & 0.110 & $+0.017$ & 0.029 & 8 & 8 & 8 \\
+DNN & 80.16 & $-0.5$ & 0.112 & $+0.020$ & 0.039 & 9 & 9 & 9 \\
+\midrule
+Perfect forecast & 0.00 & $+0.0$ & 0.093 & $+0.000$ & 0.000 &  &  &  \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Results for the internal predictor set with the allocated quantity available, over 2019 to 2023. Total cost is the forward purchase plus the settlement of the deviation from metered consumption. Regret is the difference in total cost to a perfect forecast; a negative value means the scenario cost less than forecasting without error. Mis-procurement cost charges every scenario the volume of a perfect forecast and prices only the forecast error at the realised spread, so a perfect forecast scores zero by construction. SLP is the standard load profile, the incumbent method. Ranks run within the nine scenarios above the rule.}
+\end{table}

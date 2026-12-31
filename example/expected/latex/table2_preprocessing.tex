@@ -1,0 +1,24 @@
+\begin{table}[h]
+\caption{From the raw extract to the analysed sample}\label{tab:preprocessing}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l rrr}
+\toprule%
+Step & Removed & Share & Remaining \\
+\midrule
+Raw extract, excluding the partial final year & \multicolumn{1}{c}{---} & \multicolumn{1}{c}{---} & 1\,833 \\[0.4em]
+\multicolumn{4}{l}{\textit{Quality and plausibility filters}} \\
+Deduplicated & $-132$ & 7.20\% & 1\,701 \\
+Billed amount above zero & $-34$ & 1.85\% & 1\,667 \\
+Balanced amount above threshold & $-28$ & 1.53\% & 1\,639 \\
+Sign of settled amount consistent & $-50$ & 2.73\% & 1\,589 \\
+Implausible single record removed & $-1$ & 0.05\% & 1\,588 \\
+Settlement period at most 500 days & $-4$ & 0.22\% & 1\,584 \\
+\textit{Subtotal} & $-249$ & 13.58\% & 1\,584 \\[0.4em]
+\multicolumn{4}{l}{\textit{Scope of the forecasting problem}} \\
+Preceding period available & $-300$ & 16.37\% & 1\,284 \\
+Settled within 2019 to 2023 & $-23$ & 1.25\% & 1\,261 \\
+\midrule
+\textbf{Analysed sample} & \multicolumn{1}{c}{---} & \multicolumn{1}{c}{---} & \textbf{1\,261} \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Shares are of the raw extract. Quality and plausibility filters remove 13.6 per cent of it. The remaining exclusions follow from the forecasting problem rather than from any defect: a settlement period without a predecessor carries none of the lagged predictors the models use, which is the largest single reduction at 16.4 per cent, and the study period removes a further 1.3 per cent.}
+\end{table}

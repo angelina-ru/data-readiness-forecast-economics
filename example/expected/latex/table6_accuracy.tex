@@ -1,0 +1,18 @@
+\begin{table}[h]
+\caption{Forecast accuracy by model, information stage and ablation arm}\label{tab:accuracy}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l c cccccc}
+\toprule%
+ & & \multicolumn{2}{c}{With} & \multicolumn{2}{c}{Without} & \multicolumn{2}{c}{Strict} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+Model & Metric & Stage 1 & Stage 2 & Stage 1 & Stage 2 & Stage 1 & Stage 2 \\
+\midrule
+LGBM & sMAPE & 29.96 & 30.03 & 33.62 & 33.26 & 35.29 & 37.00 \\
+ & Skill & $-0.461$ & $-0.461$ & $-0.573$ & $-0.552$ & $-0.676$ & $-0.774$ \\[0.4em]
+RF & sMAPE & 32.59 & 32.32 & 36.75 & 36.24 & 39.87 & 38.32 \\
+ & Skill & $-0.381$ & $-0.411$ & $-0.625$ & $-0.554$ & $-0.722$ & $-0.663$ \\[0.4em]
+DNN & sMAPE & 80.16 & 79.00 & 75.77 & 82.38 & 79.06 & 81.64 \\
+ & Skill & $-2.074$ & $-2.208$ & $-2.138$ & $-2.331$ & $-2.127$ & $-2.335$ \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Values are the median across the five leave-one-year-out folds. Skill is defined as $1 - (\text{MAE}_{\text{model}} / \text{MAE}_{\text{profile}})$, so a positive value indicates an improvement on the incumbent method. The profile attains an sMAPE of 23.83 and a mean absolute error of 220.0 kWh. Hyperparameters were searched separately within each fold on its training years, as was the encoding of categorical predictors.}
+\end{table}

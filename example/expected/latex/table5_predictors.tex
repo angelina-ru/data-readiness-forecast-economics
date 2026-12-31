@@ -1,0 +1,38 @@
+\begin{table}[h]
+\caption{Predictors by information stage and ablation arm}\label{tab:predictors}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l cc ccc c}
+\toprule%
+ & \multicolumn{2}{c}{Stage} & \multicolumn{3}{c}{Arm} & Known at \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-6}
+Predictor & 1 & 2 & With & Without & Strict & purchase \\
+\midrule
+\multicolumn{7}{l}{\textit{Settlement record}} \\
+allocated quantity per day & $\bullet$ & $\bullet$ & $\bullet$ & $\circ$ & $\circ$ & planned \\
+allocated quantity per day, previous period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\circ$ & partly \\
+metered quantity per day, previous period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & partly \\
+settled quantity per day, previous period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\circ$ & partly \\
+length of the settlement period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+length of the previous period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & partly \\[0.4em]
+\multicolumn{7}{l}{\textit{Calendar}} \\
+share of the period falling in winter & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+share of the period falling in spring & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+share of the period falling in summer & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+share of the period falling in autumn & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+share of the household profile falling in the period & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\
+calendar month, twelve indicators & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & planned \\[0.4em]
+\multicolumn{7}{l}{\textit{Weather}} \\
+temperature over the period, maximum & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+temperature over the period, minimum & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+temperature over the period, mean & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+temperature over the period, standard deviation & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+sunshine duration, mean per day & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\[0.4em]
+\multicolumn{7}{l}{\textit{Wholesale market}} \\
+day-ahead price, month the period opens in & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\[0.4em]
+\multicolumn{7}{l}{\textit{Heating degree days, added to stage 1 in a variant}} \\
+heating degree days per day of the period & $\circ$ & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+ratio of heating degree days to the previous period & $\circ$ & $\circ$ & $\bullet$ & $\bullet$ & $\bullet$ & no \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: $\bullet$ = included, $\circ$ = excluded. Quantities enter as rates per day because settlement periods differ in length. Stage 2 adds the same six contextual predictors to every arm. Covariates taking a single value per calendar year are excluded from the primary specification, because a year-wise evaluation cannot separate them from a label for the year. The last column refers to the purchase of the volume, 21 to 4 months before 1 January of the year the period ends in. Planned: known as a plan, from the yearly reading cycle and the shape of the profile, not in its realised value; the level of the allocation follows from the preceding reading. Partly: known only for purchases made after the reading that closes the preceding period. No: values that occur after the purchases, except that the latest purchases can follow the month whose day-ahead price is used. The stages are therefore an upper bound on what the information can contribute.}
+\end{table}

@@ -1,0 +1,6 @@
+Year,Sign under the reference schedule,Same sign under every schedule,Schedules tested
+2019,negative,False,4
+2020,positive,False,4
+2021,negative,True,4
+2022,negative,True,4
+2023,positive,False,4

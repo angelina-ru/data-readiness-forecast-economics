@@ -1,0 +1,66 @@
+Context,Arm,Feature,Origin,Internal,In the internal core,Folds kept,Folds,Fold-stable,Structural
+full,strict,Month,calendar,True,True,5,5,True,True
+full,strict,frac_autumn,calendar,True,True,5,5,True,True
+full,strict,frac_spring,calendar,True,True,5,5,True,True
+full,strict,frac_summer,calendar,True,True,5,5,True,True
+full,strict,frac_winter,calendar,True,True,5,5,True,True
+full,strict,profile_share,calendar,True,True,5,5,True,True
+full,strict,Periodlength (days),settlement record,True,True,5,5,True,True
+full,strict,Prev_Periodlength (days),settlement record,True,True,5,5,True,False
+full,strict,prev_billing_per_day,settlement record,True,True,5,5,True,False
+full,strict,Temperature (°C)_std,weather,False,False,2,5,False,False
+full,strict,Temperature (°C)_mean,weather,False,False,1,5,False,False
+full,strict,year_num,calendar,True,True,0,5,False,False
+full,strict,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+full,strict,Weighted GDP [Millions EUR],regional statistics,False,False,0,5,False,False
+full,strict,Weighted Number of companies,regional statistics,False,False,0,5,False,False
+full,strict,Weighted Population,regional statistics,False,False,0,5,False,False
+full,strict,Weighted Rate of unemployment [%],regional statistics,False,False,0,5,False,False
+full,strict,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+full,strict,Temperature (°C)_max,weather,False,False,0,5,False,False
+full,strict,Temperature (°C)_min,weather,False,False,0,5,False,False
+full,with,Month,calendar,True,True,5,5,True,True
+full,with,frac_autumn,calendar,True,True,5,5,True,True
+full,with,frac_spring,calendar,True,True,5,5,True,True
+full,with,frac_summer,calendar,True,True,5,5,True,True
+full,with,frac_winter,calendar,True,True,5,5,True,True
+full,with,profile_share,calendar,True,True,5,5,True,True
+full,with,Periodlength (days),settlement record,True,True,5,5,True,True
+full,with,balanced_per_day,settlement record,True,True,5,5,True,False
+full,with,prev_billing_per_day,settlement record,True,True,5,5,True,False
+full,with,Prev_Periodlength (days),settlement record,True,True,4,5,True,False
+full,with,prev_balanced_per_day,settlement record,True,True,4,5,True,False
+full,with,year_num,calendar,True,True,0,5,False,False
+full,with,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+full,with,Weighted GDP [Millions EUR],regional statistics,False,False,0,5,False,False
+full,with,Weighted Number of companies,regional statistics,False,False,0,5,False,False
+full,with,Weighted Population,regional statistics,False,False,0,5,False,False
+full,with,Weighted Rate of unemployment [%],regional statistics,False,False,0,5,False,False
+full,with,prev_esq_per_day,settlement record,True,True,0,5,False,False
+full,with,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+full,with,Temperature (°C)_max,weather,False,False,0,5,False,False
+full,with,Temperature (°C)_mean,weather,False,False,0,5,False,False
+full,with,Temperature (°C)_min,weather,False,False,0,5,False,False
+full,with,Temperature (°C)_std,weather,False,False,0,5,False,False
+full,without,Month,calendar,True,True,5,5,True,True
+full,without,frac_autumn,calendar,True,True,5,5,True,True
+full,without,frac_spring,calendar,True,True,5,5,True,True
+full,without,frac_summer,calendar,True,True,5,5,True,True
+full,without,frac_winter,calendar,True,True,5,5,True,True
+full,without,profile_share,calendar,True,True,5,5,True,True
+full,without,Periodlength (days),settlement record,True,True,5,5,True,True
+full,without,Prev_Periodlength (days),settlement record,True,True,5,5,True,False
+full,without,prev_billing_per_day,settlement record,True,True,5,5,True,False
+full,without,prev_balanced_per_day,settlement record,True,True,1,5,False,False
+full,without,prev_esq_per_day,settlement record,True,True,1,5,False,False
+full,without,Temperature (°C)_std,weather,False,False,1,5,False,False
+full,without,year_num,calendar,True,True,0,5,False,False
+full,without,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+full,without,Weighted GDP [Millions EUR],regional statistics,False,False,0,5,False,False
+full,without,Weighted Number of companies,regional statistics,False,False,0,5,False,False
+full,without,Weighted Population,regional statistics,False,False,0,5,False,False
+full,without,Weighted Rate of unemployment [%],regional statistics,False,False,0,5,False,False
+full,without,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+full,without,Temperature (°C)_max,weather,False,False,0,5,False,False
+full,without,Temperature (°C)_mean,weather,False,False,0,5,False,False
+full,without,Temperature (°C)_min,weather,False,False,0,5,False,False

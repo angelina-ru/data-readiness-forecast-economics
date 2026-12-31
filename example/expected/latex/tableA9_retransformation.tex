@@ -1,0 +1,41 @@
+\begin{table}[h]
+\caption{Accuracy, volume and cost under different returns from the log scale}\label{tab:retransformation}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l cr rr rrr}
+\toprule%
+ & & & \multicolumn{2}{c}{Volume deviation} & \multicolumn{3}{c}{Costs (MEUR)} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-8}
+Forecast & sMAPE & Skill & (GWh) & (\%) & Total & Regret & Mis-proc. \\
+\midrule
+\multicolumn{8}{l}{\textit{Log target, as reported}} \\
+RF & 32.59 & $-0.381$ & $-0.2$ & $-19.0$ & 0.110 & $+0.017$ & 0.029 \\
+LGBM & 29.96 & $-0.461$ & $-0.2$ & $-19.5$ & 0.103 & $+0.010$ & 0.017 \\
+DNN & 80.16 & $-2.074$ & $-0.5$ & $-44.8$ & 0.112 & $+0.020$ & 0.039 \\
+XGB & 26.38 & $-0.071$ & $-0.1$ & $-5.7$ & 0.097 & $+0.004$ & 0.014 \\
+kNN & 31.66 & $-0.386$ & $-0.2$ & $-17.3$ & 0.100 & $+0.007$ & 0.017 \\
+DT & 32.30 & $-0.472$ & $-0.1$ & $-9.4$ & 0.099 & $+0.006$ & 0.018 \\
+LR & 27.23 & $-0.139$ & $-0.0$ & $-2.5$ & 0.094 & $+0.001$ & 0.015 \\
+SVR & 28.86 & $-0.058$ & $-0.0$ & $-2.7$ & 0.095 & $+0.002$ & 0.016 \\[0.4em]
+\multicolumn{8}{l}{\textit{Log target with smearing}} \\
+RF & 35.27 & $-0.454$ & $-0.1$ & $-5.3$ & 0.108 & $+0.015$ & 0.029 \\
+LGBM & 34.07 & $-0.484$ & $-0.0$ & $-0.3$ & 0.095 & $+0.002$ & 0.017 \\
+DNN & 81.56 & $-2.563$ & $+0.4$ & $+33.5$ & 0.081 & $-0.012$ & 0.058 \\
+XGB & 26.55 & $-0.084$ & $-0.0$ & $-1.2$ & 0.095 & $+0.002$ & 0.014 \\
+kNN & 32.62 & $-0.378$ & $-0.1$ & $-6.9$ & 0.096 & $+0.003$ & 0.017 \\
+DT & 33.01 & $-0.519$ & $+0.0$ & $+1.8$ & 0.094 & $+0.002$ & 0.019 \\
+LR & 27.69 & $-0.172$ & $+0.0$ & $+4.1$ & 0.092 & $-0.001$ & 0.016 \\
+SVR & 29.22 & $-0.080$ & $+0.0$ & $+3.1$ & 0.093 & $-0.000$ & 0.016 \\[0.4em]
+\multicolumn{8}{l}{\textit{Target in kilowatt hours}} \\
+RF & 35.96 & $-0.452$ & $+0.0$ & $+1.9$ & 0.093 & $-0.000$ & 0.032 \\
+LGBM & 41.54 & $-0.440$ & $+0.0$ & $+0.9$ & 0.094 & $+0.001$ & 0.017 \\
+DNN & 78.17 & $-2.260$ & $-0.1$ & $-5.9$ & 0.091 & $-0.002$ & 0.040 \\[0.4em]
+\multicolumn{8}{l}{\textit{Log target, fitted on the absolute error}} \\
+LGBM & 33.03 & $-0.638$ & $-0.2$ & $-21.7$ & 0.104 & $+0.011$ & 0.018 \\[0.4em]
+\multicolumn{8}{l}{\textit{Without a model}} \\
+Standard load profile & 23.83 & $+0.000$ & $-0.0$ & $-0.3$ & 0.094 & $+0.001$ & 0.012 \\
+Persistence & 29.46 & $-0.070$ & $-0.0$ & $-0.8$ & 0.094 & $+0.001$ & 0.015 \\
+Persistence by length & 32.04 & $-4.420$ & $+1.0$ & $+88.9$ & 0.064 & $-0.029$ & 0.071 \\
+Recalibrated allocation & 29.34 & $-0.032$ & $+0.0$ & $+0.0$ & 0.094 & $+0.001$ & 0.013 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Stage 1 with the allocated quantity available. sMAPE and skill are medians across the held-out years. Smearing multiplies the forecast by the mean of the exponentiated residuals, estimated for each held-out year on the residuals of the same model in the other held-out years. The models with a target in kilowatt hours and the model fitted on the absolute error have a hyperparameter search of their own. Regret is the difference in total cost to a perfect forecast.}
+\end{table}

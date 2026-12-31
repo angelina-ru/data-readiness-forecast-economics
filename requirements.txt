@@ -1,0 +1,27 @@
+# Direct dependencies; pip resolves the rest.
+# Models, core and matplotlib: the versions behind the reported results.
+# Interpreter: Python 3.12.9 (also recorded in .python-version).
+
+# core
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.15.2
+
+# models
+scikit-learn==1.6.1
+lightgbm==4.7.0
+xgboost==3.3.0
+tensorflow==2.18.0
+keras==3.8.0
+
+# figures
+matplotlib==3.10.1
+pypdf==7.4.2
+
+# io / config
+python-dotenv==1.2.5
+openpyxl==3.1.5
+pyarrow==27.0.0
+
+# tests
+pytest==9.2.0

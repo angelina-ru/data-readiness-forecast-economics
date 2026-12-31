@@ -1,0 +1,22 @@
+\begin{table}[h]
+\caption{Forecast accuracy of the models reported in the appendix}\label{tab:accuracy-appendix}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l c cccccc}
+\toprule%
+ & & \multicolumn{2}{c}{With} & \multicolumn{2}{c}{Without} & \multicolumn{2}{c}{Strict} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+Model & Metric & Stage 1 & Stage 2 & Stage 1 & Stage 2 & Stage 1 & Stage 2 \\
+\midrule
+XGB & sMAPE & 26.38 & 26.19 & --- & --- & --- & --- \\
+ & Skill & $-0.071$ & $-0.068$ & --- & --- & --- & --- \\[0.4em]
+kNN & sMAPE & 31.66 & 34.64 & --- & --- & --- & --- \\
+ & Skill & $-0.386$ & $-0.616$ & --- & --- & --- & --- \\[0.4em]
+DT & sMAPE & 32.30 & 35.04 & --- & --- & --- & --- \\
+ & Skill & $-0.472$ & $-0.556$ & --- & --- & --- & --- \\[0.4em]
+SVR & sMAPE & 28.86 & 30.66 & --- & --- & --- & --- \\
+ & Skill & $-0.058$ & $-0.134$ & --- & --- & --- & --- \\[0.4em]
+LR & sMAPE & 27.23 & 27.06 & --- & --- & --- & --- \\
+ & Skill & $-0.139$ & $-0.128$ & --- & --- & --- & --- \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Read as in the corresponding table of the main text. Eight models compete in the arm that retains the allocated quantity. The second boosting implementation performs comparably to the retained one, 26.38 against 29.96 sMAPE, and was left out of the ablation arms as redundant with it rather than as inferior; the remaining four trail the best retained model by -2.7 to 2.3 sMAPE points. A dash marks a cell that was not evaluated.}
+\end{table}

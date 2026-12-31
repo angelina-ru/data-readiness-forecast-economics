@@ -1,0 +1,4 @@
+Stage,Arm,Comparison,Spearman
+1,with,accuracy vs total cost,0.833333333333
+1,with,accuracy vs mis-procurement,1
+1,with,total cost vs forecast volume,-0.97619047619

@@ -1,0 +1,52 @@
+\begin{table}[h]
+\caption{Skill of the main models fitted at several seeds}\label{tab:seeds}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}c l l rrrrr rr}
+\toprule%
+ & & & \multicolumn{5}{c}{MAE skill in the held-out year} & \multicolumn{2}{c}{Across years} \\
+\cmidrule(lr){4-8} \cmidrule(lr){9-10}
+Stage & Model & & 2019 & 2020 & 2021 & 2022 & 2023 & Median & Mean \\
+\midrule
+\multicolumn{10}{l}{\textit{Arm: With (allocation available)}} \\
+1 & LGBM & reported & $-1.845$ & $-0.730$ & $-0.149$ & $-0.461$ & $-0.164$ & $-0.461$ & $-0.670$ \\
+ &  & range & 0.003 & 0.056 & 0.142 & 0.124 & 0.166 & 0.124 & 0.090 \\
+ & RF & reported & $-0.174$ & $-0.033$ & $-1.129$ & $-1.695$ & $-0.381$ & $-0.381$ & $-0.683$ \\
+ &  & range & 0.084 & 0.059 & 0.035 & 0.040 & 0.009 & 0.009 & 0.009 \\
+ & DNN & reported & $-1.884$ & $-2.021$ & $-2.303$ & $-2.074$ & $-2.643$ & $-2.074$ & $-2.185$ \\
+ &  & range & 0.196 & 0.376 & 0.242 & 0.195 & 0.998 & 0.358 & 0.182 \\
+2 & LGBM & reported & $-1.845$ & $-0.747$ & $-0.165$ & $-0.461$ & $-0.080$ & $-0.461$ & $-0.660$ \\
+ &  & range & 0.003 & 0.053 & 0.155 & 0.120 & 0.169 & 0.120 & 0.091 \\
+ & RF & reported & $-0.199$ & $-0.094$ & $-1.154$ & $-1.658$ & $-0.411$ & $-0.411$ & $-0.703$ \\
+ &  & range & 0.034 & 0.096 & 0.072 & 0.037 & 0.035 & 0.035 & 0.026 \\
+ & DNN & reported & $-1.955$ & $-1.951$ & $-2.364$ & $-2.208$ & $-2.639$ & $-2.208$ & $-2.224$ \\
+ &  & range & 0.245 & 0.538 & 0.146 & 0.382 & 0.741 & 0.382 & 0.166 \\[0.4em]
+\multicolumn{10}{l}{\textit{Arm: Without (allocation removed)}} \\
+1 & LGBM & reported & $-1.845$ & $-0.843$ & $-0.310$ & $-0.573$ & $-0.168$ & $-0.573$ & $-0.748$ \\
+ &  & range & 0.003 & 0.046 & 0.143 & 0.130 & 0.129 & 0.130 & 0.085 \\
+ & RF & reported & $-0.379$ & $-0.048$ & $-1.199$ & $-1.778$ & $-0.625$ & $-0.625$ & $-0.806$ \\
+ &  & range & 0.053 & 0.009 & 0.015 & 0.130 & 0.112 & 0.112 & 0.018 \\
+ & DNN & reported & $-1.888$ & $-1.884$ & $-2.300$ & $-2.138$ & $-2.445$ & $-2.138$ & $-2.131$ \\
+ &  & range & 0.057 & 0.543 & 0.227 & 0.138 & 1.419 & 0.152 & 0.357 \\
+2 & LGBM & reported & $-1.845$ & $-0.860$ & $-0.332$ & $-0.552$ & $-0.208$ & $-0.552$ & $-0.759$ \\
+ &  & range & 0.003 & 0.044 & 0.141 & 0.159 & 0.069 & 0.159 & 0.076 \\
+ & RF & reported & $-0.418$ & $-0.103$ & $-1.201$ & $-1.690$ & $-0.554$ & $-0.554$ & $-0.793$ \\
+ &  & range & 0.092 & 0.025 & 0.032 & 0.093 & 0.045 & 0.045 & 0.028 \\
+ & DNN & reported & $-1.956$ & $-1.903$ & $-2.331$ & $-2.633$ & $-2.628$ & $-2.331$ & $-2.290$ \\
+ &  & range & 0.076 & 0.394 & 0.240 & 0.384 & 3.232 & 0.286 & 0.618 \\[0.4em]
+\multicolumn{10}{l}{\textit{Arm: Strict (allocation and lags removed)}} \\
+1 & LGBM & reported & $-1.845$ & $-0.881$ & $-0.230$ & $-0.676$ & $-0.133$ & $-0.676$ & $-0.753$ \\
+ &  & range & 0.003 & 0.058 & 0.102 & 0.157 & 0.160 & 0.157 & 0.095 \\
+ & RF & reported & $-0.722$ & $-0.051$ & $-1.285$ & $-1.829$ & $-0.598$ & $-0.722$ & $-0.897$ \\
+ &  & range & 0.181 & 0.055 & 0.067 & 0.082 & 0.039 & 0.112 & 0.021 \\
+ & DNN & reported & $-1.923$ & $-1.961$ & $-2.382$ & $-2.127$ & $-2.235$ & $-2.127$ & $-2.126$ \\
+ &  & range & 0.098 & 0.419 & 0.118 & 0.049 & 0.934 & 0.164 & 0.221 \\
+2 & LGBM & reported & $-1.845$ & $-0.909$ & $-0.363$ & $-0.774$ & $-0.181$ & $-0.774$ & $-0.814$ \\
+ &  & range & 0.003 & 0.061 & 0.188 & 0.084 & 0.105 & 0.084 & 0.082 \\
+ & RF & reported & $-0.567$ & $-0.049$ & $-1.190$ & $-1.829$ & $-0.663$ & $-0.663$ & $-0.860$ \\
+ &  & range & 0.079 & 0.069 & 0.107 & 0.062 & 0.167 & 0.037 & 0.040 \\
+ & DNN & reported & $-2.070$ & $-1.914$ & $-2.528$ & $-2.370$ & $-2.335$ & $-2.335$ & $-2.243$ \\
+ &  & range & 0.745 & 0.403 & 0.165 & 0.143 & 0.088 & 0.135 & 0.243 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Reported is the fit of the main results. The range is the distance between the lowest and the highest value over three seeds. The seed draws the rows and predictors of each tree, the starting weights of the network and the market locations held out to stop the training. All seeds share the hyperparameters chosen at the first.}
+\end{table}

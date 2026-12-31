@@ -1,0 +1,26 @@
+\begin{table}[h]
+\caption{LGBM fitted on the squared and on the absolute error}\label{tab:absolute-error}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l rrrrr rc rr}
+\toprule%
+ & \multicolumn{5}{c}{MAE skill in the held-out year} & \multicolumn{2}{c}{Across years} & \multicolumn{2}{c}{Years ahead} \\
+\cmidrule(lr){2-6} \cmidrule(lr){7-8} \cmidrule(lr){9-10}
+Fitted on & 2019 & 2020 & 2021 & 2022 & 2023 & Mean & 95\% interval & MAE & sMAPE \\
+\midrule
+\multicolumn{10}{l}{\textit{Arm: With (allocation available)}} \\
+Squared error & $-1.845$ & $-0.730$ & $-0.149$ & $-0.461$ & $-0.164$ & $-0.670$ & $-1.538$ to $+0.199$ & 0 & 0 \\
+Absolute error & $-1.843$ & $-0.778$ & $-0.219$ & $-0.638$ & $-0.096$ & $-0.715$ & $-1.573$ to $+0.144$ & 0 & 0 \\
+Difference &  &  &  &  &  & $-0.045$ & $-0.158$ to $+0.068$ &  &  \\
+Range over seeds & 0.002 & 0.040 & 0.123 & 0.055 & 0.146 & 0.071 &  &  &  \\[0.4em]
+\multicolumn{10}{l}{\textit{Arm: Without (allocation removed)}} \\
+Squared error & $-1.845$ & $-0.843$ & $-0.310$ & $-0.573$ & $-0.168$ & $-0.748$ & $-1.574$ to $+0.079$ & 0 & 0 \\
+Absolute error & $-1.843$ & $-0.843$ & $-0.370$ & $-0.762$ & $-0.147$ & $-0.793$ & $-1.603$ to $+0.017$ & 0 & 0 \\
+Difference &  &  &  &  &  & $-0.046$ & $-0.153$ to $+0.061$ &  &  \\[0.4em]
+\multicolumn{10}{l}{\textit{Arm: Strict (allocation and lags removed)}} \\
+Squared error & $-1.845$ & $-0.881$ & $-0.230$ & $-0.676$ & $-0.133$ & $-0.753$ & $-1.603$ to $+0.097$ & 0 & 0 \\
+Absolute error & $-1.843$ & $-0.878$ & $-0.338$ & $-0.829$ & $-0.204$ & $-0.818$ & $-1.619$ to $-0.018$ & 0 & 0 \\
+Difference &  &  &  &  &  & $-0.066$ & $-0.151$ to $+0.020$ &  &  \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Stage 1. Both fits have the target on the logarithmic scale and a hyperparameter search of their own; the squared error is that of the main results. The interval is a t interval across the yearly values. Years ahead counts the held-out years in which the model has a lower error than the standard load profile. The range is the distance between the lowest and the highest value over three seeds, which share the hyperparameters chosen at the first.}
+\end{table}

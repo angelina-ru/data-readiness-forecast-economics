@@ -1,0 +1,416 @@
+Context,Arm,Fold,Feature,Consensus,Origin,Internal
+no_annual,strict,2019,prev_billing_per_day,0.575538415465,settlement record,True
+no_annual,strict,2019,Prev_Periodlength (days),0.174077616755,settlement record,True
+no_annual,strict,2019,profile_share,0.0352691153628,calendar,True
+no_annual,strict,2019,Temperature (°C)_std,0.0334920212958,weather,False
+no_annual,strict,2019,Periodlength (days),0.0293940913688,settlement record,True
+no_annual,strict,2019,Temperature (°C)_mean,0.0254547760172,weather,False
+no_annual,strict,2019,frac_winter,0.0220156664935,calendar,True
+no_annual,strict,2019,frac_spring,0.0213500068487,calendar,True
+no_annual,strict,2019,Sunshine Duration (min/day),0.0177570119679,weather,False
+no_annual,strict,2019,Temperature (°C)_max,0.0112470230745,weather,False
+no_annual,strict,2019,frac_summer,0.00857574819191,calendar,True
+no_annual,strict,2019,frac_autumn,0.00803612249345,calendar,True
+no_annual,strict,2019,Month,0.00558978098076,calendar,True
+no_annual,strict,2019,Month,0.00523733084341,calendar,True
+no_annual,strict,2019,Temperature (°C)_min,0.00507088112574,weather,False
+no_annual,strict,2019,Month,0.00418747336061,calendar,True
+no_annual,strict,2019,Month,0.00406274612287,calendar,True
+no_annual,strict,2019,Day Ahead Price [EUR/kWh],0.00373730773657,market price,False
+no_annual,strict,2019,Month,0.00239757582031,calendar,True
+no_annual,strict,2019,Month,0.00229687810869,calendar,True
+no_annual,strict,2019,Month,0.00223576613057,calendar,True
+no_annual,strict,2019,Month,0.000903938328563,calendar,True
+no_annual,strict,2019,Month,0.000837965773317,calendar,True
+no_annual,strict,2019,Month,0.000683568983956,calendar,True
+no_annual,strict,2019,Month,0.000395413093863,calendar,True
+no_annual,strict,2019,Month,0.000155758256752,calendar,True
+no_annual,strict,2020,prev_billing_per_day,0.619130224567,settlement record,True
+no_annual,strict,2020,Prev_Periodlength (days),0.181461217311,settlement record,True
+no_annual,strict,2020,Temperature (°C)_mean,0.0262058875111,weather,False
+no_annual,strict,2020,profile_share,0.0257409743675,calendar,True
+no_annual,strict,2020,Sunshine Duration (min/day),0.0201054912144,weather,False
+no_annual,strict,2020,Periodlength (days),0.0196483925539,settlement record,True
+no_annual,strict,2020,frac_spring,0.0182068239936,calendar,True
+no_annual,strict,2020,Temperature (°C)_std,0.0171275967172,weather,False
+no_annual,strict,2020,frac_winter,0.0110291339774,calendar,True
+no_annual,strict,2020,frac_summer,0.0101395232124,calendar,True
+no_annual,strict,2020,Day Ahead Price [EUR/kWh],0.00745864012359,market price,False
+no_annual,strict,2020,Month,0.00658263936647,calendar,True
+no_annual,strict,2020,Temperature (°C)_max,0.00618412713253,weather,False
+no_annual,strict,2020,Month,0.00549849498549,calendar,True
+no_annual,strict,2020,Month,0.00539445642127,calendar,True
+no_annual,strict,2020,Month,0.00532729685162,calendar,True
+no_annual,strict,2020,frac_autumn,0.00418817158233,calendar,True
+no_annual,strict,2020,Temperature (°C)_min,0.00322972126482,weather,False
+no_annual,strict,2020,Month,0.00216035529138,calendar,True
+no_annual,strict,2020,Month,0.0021318274875,calendar,True
+no_annual,strict,2020,Month,0.00146650811495,calendar,True
+no_annual,strict,2020,Month,0.000686851242832,calendar,True
+no_annual,strict,2020,Month,0.000554668746589,calendar,True
+no_annual,strict,2020,Month,0.000121673439735,calendar,True
+no_annual,strict,2020,Month,0.000119425203753,calendar,True
+no_annual,strict,2020,Month,9.98773190532e-05,calendar,True
+no_annual,strict,2021,prev_billing_per_day,0.604270610226,settlement record,True
+no_annual,strict,2021,Prev_Periodlength (days),0.17533881556,settlement record,True
+no_annual,strict,2021,profile_share,0.03306948357,calendar,True
+no_annual,strict,2021,Periodlength (days),0.0287859281027,settlement record,True
+no_annual,strict,2021,frac_spring,0.0250749523411,calendar,True
+no_annual,strict,2021,Temperature (°C)_std,0.0237103860649,weather,False
+no_annual,strict,2021,frac_winter,0.0206083244203,calendar,True
+no_annual,strict,2021,Temperature (°C)_mean,0.0165156604572,weather,False
+no_annual,strict,2021,Sunshine Duration (min/day),0.0143126854179,weather,False
+no_annual,strict,2021,frac_autumn,0.009315200124,calendar,True
+no_annual,strict,2021,frac_summer,0.00823392685646,calendar,True
+no_annual,strict,2021,Month,0.00568187470877,calendar,True
+no_annual,strict,2021,Month,0.00525673020938,calendar,True
+no_annual,strict,2021,Day Ahead Price [EUR/kWh],0.00442717284243,market price,False
+no_annual,strict,2021,Month,0.00420133655699,calendar,True
+no_annual,strict,2021,Month,0.00393538605211,calendar,True
+no_annual,strict,2021,Temperature (°C)_max,0.00312952150288,weather,False
+no_annual,strict,2021,Month,0.00299494219261,calendar,True
+no_annual,strict,2021,Temperature (°C)_min,0.00283642419498,weather,False
+no_annual,strict,2021,Month,0.00265077023734,calendar,True
+no_annual,strict,2021,Month,0.00259073314957,calendar,True
+no_annual,strict,2021,Month,0.00115224554277,calendar,True
+no_annual,strict,2021,Month,0.000827923165744,calendar,True
+no_annual,strict,2021,Month,0.000693009313145,calendar,True
+no_annual,strict,2021,Month,0.000324669386856,calendar,True
+no_annual,strict,2021,Month,6.1287803653e-05,calendar,True
+no_annual,strict,2022,prev_billing_per_day,0.59861910413,settlement record,True
+no_annual,strict,2022,Prev_Periodlength (days),0.155873378843,settlement record,True
+no_annual,strict,2022,profile_share,0.0403608537088,calendar,True
+no_annual,strict,2022,frac_spring,0.0331598050328,calendar,True
+no_annual,strict,2022,Periodlength (days),0.0292602920858,settlement record,True
+no_annual,strict,2022,frac_winter,0.0230127827962,calendar,True
+no_annual,strict,2022,Sunshine Duration (min/day),0.0205258709809,weather,False
+no_annual,strict,2022,Temperature (°C)_std,0.0181492677747,weather,False
+no_annual,strict,2022,Temperature (°C)_mean,0.0174784445679,weather,False
+no_annual,strict,2022,frac_summer,0.0137471036255,calendar,True
+no_annual,strict,2022,frac_autumn,0.00843888098676,calendar,True
+no_annual,strict,2022,Month,0.00490595425177,calendar,True
+no_annual,strict,2022,Month,0.00478398166815,calendar,True
+no_annual,strict,2022,Month,0.00469725086047,calendar,True
+no_annual,strict,2022,Day Ahead Price [EUR/kWh],0.00446670101623,market price,False
+no_annual,strict,2022,Month,0.00443123570103,calendar,True
+no_annual,strict,2022,Month,0.00431463856889,calendar,True
+no_annual,strict,2022,Month,0.00359943930904,calendar,True
+no_annual,strict,2022,Month,0.00354879353186,calendar,True
+no_annual,strict,2022,Temperature (°C)_min,0.00189649939366,weather,False
+no_annual,strict,2022,Temperature (°C)_max,0.00177912997738,weather,False
+no_annual,strict,2022,Month,0.00108073132154,calendar,True
+no_annual,strict,2022,Month,0.00095886288661,calendar,True
+no_annual,strict,2022,Month,0.000485705786072,calendar,True
+no_annual,strict,2022,Month,0.000245254743241,calendar,True
+no_annual,strict,2022,Month,0.000180036451508,calendar,True
+no_annual,strict,2023,prev_billing_per_day,0.580781110156,settlement record,True
+no_annual,strict,2023,Prev_Periodlength (days),0.183232001166,settlement record,True
+no_annual,strict,2023,profile_share,0.0408987098627,calendar,True
+no_annual,strict,2023,frac_spring,0.0282088690571,calendar,True
+no_annual,strict,2023,Periodlength (days),0.0256050518857,settlement record,True
+no_annual,strict,2023,Sunshine Duration (min/day),0.0247413251413,weather,False
+no_annual,strict,2023,Temperature (°C)_std,0.0201580790017,weather,False
+no_annual,strict,2023,frac_summer,0.0154782473472,calendar,True
+no_annual,strict,2023,frac_winter,0.012960230376,calendar,True
+no_annual,strict,2023,frac_autumn,0.0112374009878,calendar,True
+no_annual,strict,2023,Temperature (°C)_mean,0.0106917068823,weather,False
+no_annual,strict,2023,Temperature (°C)_max,0.00557364512996,weather,False
+no_annual,strict,2023,Month,0.00527737329217,calendar,True
+no_annual,strict,2023,Day Ahead Price [EUR/kWh],0.00453092488762,market price,False
+no_annual,strict,2023,Month,0.00450819666712,calendar,True
+no_annual,strict,2023,Month,0.00423929159568,calendar,True
+no_annual,strict,2023,Month,0.00356706477697,calendar,True
+no_annual,strict,2023,Month,0.0034388282057,calendar,True
+no_annual,strict,2023,Month,0.00317010067473,calendar,True
+no_annual,strict,2023,Month,0.00302805443094,calendar,True
+no_annual,strict,2023,Month,0.0025823124816,calendar,True
+no_annual,strict,2023,Temperature (°C)_min,0.00230752817331,weather,False
+no_annual,strict,2023,Month,0.00220678467265,calendar,True
+no_annual,strict,2023,Month,0.000646331298505,calendar,True
+no_annual,strict,2023,Month,0.000619698303792,calendar,True
+no_annual,strict,2023,Month,0.000311133544544,calendar,True
+no_annual,with,2019,prev_billing_per_day,0.307601670396,settlement record,True
+no_annual,with,2019,balanced_per_day,0.253938253686,settlement record,True
+no_annual,with,2019,Prev_Periodlength (days),0.123899834308,settlement record,True
+no_annual,with,2019,prev_balanced_per_day,0.0925879336677,settlement record,True
+no_annual,with,2019,profile_share,0.0378032684154,calendar,True
+no_annual,with,2019,prev_esq_per_day,0.0269590765456,settlement record,True
+no_annual,with,2019,Periodlength (days),0.026919124063,settlement record,True
+no_annual,with,2019,Temperature (°C)_std,0.025798684903,weather,False
+no_annual,with,2019,frac_spring,0.0174416280915,calendar,True
+no_annual,with,2019,Temperature (°C)_mean,0.0161276195842,weather,False
+no_annual,with,2019,frac_winter,0.0155298965453,calendar,True
+no_annual,with,2019,Sunshine Duration (min/day),0.0133214052591,weather,False
+no_annual,with,2019,Temperature (°C)_max,0.00777235012115,weather,False
+no_annual,with,2019,Month,0.00580779955338,calendar,True
+no_annual,with,2019,frac_summer,0.00524531137862,calendar,True
+no_annual,with,2019,frac_autumn,0.00485741754053,calendar,True
+no_annual,with,2019,Day Ahead Price [EUR/kWh],0.00328217031228,market price,False
+no_annual,with,2019,Temperature (°C)_min,0.00293449985984,weather,False
+no_annual,with,2019,Month,0.00268705751487,calendar,True
+no_annual,with,2019,Month,0.00218171768546,calendar,True
+no_annual,with,2019,Month,0.00200507673879,calendar,True
+no_annual,with,2019,Month,0.00122627424294,calendar,True
+no_annual,with,2019,Month,0.00117208494066,calendar,True
+no_annual,with,2019,Month,0.00117045739116,calendar,True
+no_annual,with,2019,Month,0.000692599808919,calendar,True
+no_annual,with,2019,Month,0.000345974063771,calendar,True
+no_annual,with,2019,Month,0.0003124298406,calendar,True
+no_annual,with,2019,Month,0.000281408803208,calendar,True
+no_annual,with,2019,Month,9.69747385557e-05,calendar,True
+no_annual,with,2020,balanced_per_day,0.378263559501,settlement record,True
+no_annual,with,2020,prev_billing_per_day,0.221685717495,settlement record,True
+no_annual,with,2020,prev_balanced_per_day,0.0934673747956,settlement record,True
+no_annual,with,2020,Prev_Periodlength (days),0.0773228917455,settlement record,True
+no_annual,with,2020,prev_esq_per_day,0.0422072580305,settlement record,True
+no_annual,with,2020,profile_share,0.0397726307972,calendar,True
+no_annual,with,2020,Temperature (°C)_std,0.0271680665841,weather,False
+no_annual,with,2020,frac_spring,0.0192873281173,calendar,True
+no_annual,with,2020,Temperature (°C)_mean,0.0191364059477,weather,False
+no_annual,with,2020,Periodlength (days),0.0188556523659,settlement record,True
+no_annual,with,2020,Sunshine Duration (min/day),0.0134126665215,weather,False
+no_annual,with,2020,frac_winter,0.0119707735807,calendar,True
+no_annual,with,2020,Temperature (°C)_max,0.00647338178545,weather,False
+no_annual,with,2020,Day Ahead Price [EUR/kWh],0.00559957445638,market price,False
+no_annual,with,2020,frac_summer,0.00455812769411,calendar,True
+no_annual,with,2020,Month,0.00441644434045,calendar,True
+no_annual,with,2020,Month,0.00304802632847,calendar,True
+no_annual,with,2020,Month,0.00262922266674,calendar,True
+no_annual,with,2020,frac_autumn,0.00243324250793,calendar,True
+no_annual,with,2020,Temperature (°C)_min,0.00239614765848,weather,False
+no_annual,with,2020,Month,0.00222606153704,calendar,True
+no_annual,with,2020,Month,0.00123565361774,calendar,True
+no_annual,with,2020,Month,0.00089102141848,calendar,True
+no_annual,with,2020,Month,0.000622638712837,calendar,True
+no_annual,with,2020,Month,0.000310046127107,calendar,True
+no_annual,with,2020,Month,0.000230603105683,calendar,True
+no_annual,with,2020,Month,0.00014604281654,calendar,True
+no_annual,with,2020,Month,0.000137528979626,calendar,True
+no_annual,with,2020,Month,9.59107644606e-05,calendar,True
+no_annual,with,2021,balanced_per_day,0.348336922221,settlement record,True
+no_annual,with,2021,prev_billing_per_day,0.230343492595,settlement record,True
+no_annual,with,2021,Prev_Periodlength (days),0.0971562688806,settlement record,True
+no_annual,with,2021,prev_balanced_per_day,0.0909617440321,settlement record,True
+no_annual,with,2021,profile_share,0.0593901904516,calendar,True
+no_annual,with,2021,prev_esq_per_day,0.0340424146714,settlement record,True
+no_annual,with,2021,Periodlength (days),0.0254298010668,settlement record,True
+no_annual,with,2021,Temperature (°C)_std,0.0230109253939,weather,False
+no_annual,with,2021,frac_spring,0.0164737363698,calendar,True
+no_annual,with,2021,frac_winter,0.0138496474543,calendar,True
+no_annual,with,2021,Temperature (°C)_mean,0.0129093061936,weather,False
+no_annual,with,2021,Sunshine Duration (min/day),0.0114415046672,weather,False
+no_annual,with,2021,frac_summer,0.00505280283172,calendar,True
+no_annual,with,2021,frac_autumn,0.00494435820673,calendar,True
+no_annual,with,2021,Month,0.00394255914582,calendar,True
+no_annual,with,2021,Day Ahead Price [EUR/kWh],0.0037772151623,market price,False
+no_annual,with,2021,Month,0.00344302828383,calendar,True
+no_annual,with,2021,Temperature (°C)_max,0.00340750503685,weather,False
+no_annual,with,2021,Month,0.00247378225666,calendar,True
+no_annual,with,2021,Temperature (°C)_min,0.00203053151591,weather,False
+no_annual,with,2021,Month,0.00195074519234,calendar,True
+no_annual,with,2021,Month,0.0014052506147,calendar,True
+no_annual,with,2021,Month,0.00122019431546,calendar,True
+no_annual,with,2021,Month,0.00120251952351,calendar,True
+no_annual,with,2021,Month,0.000668448317035,calendar,True
+no_annual,with,2021,Month,0.000481376000382,calendar,True
+no_annual,with,2021,Month,0.000281756256296,calendar,True
+no_annual,with,2021,Month,0.00021043289636,calendar,True
+no_annual,with,2021,Month,0.000161540446438,calendar,True
+no_annual,with,2022,balanced_per_day,0.364251424196,settlement record,True
+no_annual,with,2022,prev_billing_per_day,0.197464153697,settlement record,True
+no_annual,with,2022,prev_balanced_per_day,0.1098294079,settlement record,True
+no_annual,with,2022,profile_share,0.0745499072072,calendar,True
+no_annual,with,2022,Prev_Periodlength (days),0.0625250856344,settlement record,True
+no_annual,with,2022,prev_esq_per_day,0.0326943818862,settlement record,True
+no_annual,with,2022,Periodlength (days),0.0281107635034,settlement record,True
+no_annual,with,2022,frac_spring,0.0276544535193,calendar,True
+no_annual,with,2022,frac_winter,0.0221166839626,calendar,True
+no_annual,with,2022,Temperature (°C)_std,0.0145267433196,weather,False
+no_annual,with,2022,Sunshine Duration (min/day),0.0142396948953,weather,False
+no_annual,with,2022,Temperature (°C)_mean,0.0134572947482,weather,False
+no_annual,with,2022,frac_summer,0.00726136051092,calendar,True
+no_annual,with,2022,frac_autumn,0.00531134026958,calendar,True
+no_annual,with,2022,Month,0.00509301935404,calendar,True
+no_annual,with,2022,Day Ahead Price [EUR/kWh],0.00318509942214,market price,False
+no_annual,with,2022,Temperature (°C)_max,0.00235719247548,weather,False
+no_annual,with,2022,Month,0.00224168545758,calendar,True
+no_annual,with,2022,Month,0.00210405503559,calendar,True
+no_annual,with,2022,Month,0.00204595295025,calendar,True
+no_annual,with,2022,Month,0.00192258002301,calendar,True
+no_annual,with,2022,Month,0.00185289689323,calendar,True
+no_annual,with,2022,Month,0.00170017296572,calendar,True
+no_annual,with,2022,Temperature (°C)_min,0.00164838013356,weather,False
+no_annual,with,2022,Month,0.000659558699652,calendar,True
+no_annual,with,2022,Month,0.00058544643734,calendar,True
+no_annual,with,2022,Month,0.000253358376918,calendar,True
+no_annual,with,2022,Month,0.000227537934269,calendar,True
+no_annual,with,2022,Month,0.000130368591061,calendar,True
+no_annual,with,2023,balanced_per_day,0.357599339205,settlement record,True
+no_annual,with,2023,prev_billing_per_day,0.209071165762,settlement record,True
+no_annual,with,2023,prev_balanced_per_day,0.0915775391535,settlement record,True
+no_annual,with,2023,Prev_Periodlength (days),0.0890094941939,settlement record,True
+no_annual,with,2023,profile_share,0.0473933869706,calendar,True
+no_annual,with,2023,prev_esq_per_day,0.0432471471216,settlement record,True
+no_annual,with,2023,frac_spring,0.0263874280656,calendar,True
+no_annual,with,2023,Sunshine Duration (min/day),0.0234629151695,weather,False
+no_annual,with,2023,Temperature (°C)_std,0.0228916068484,weather,False
+no_annual,with,2023,Periodlength (days),0.0223794465344,settlement record,True
+no_annual,with,2023,frac_winter,0.0133034471197,calendar,True
+no_annual,with,2023,frac_summer,0.00906649183417,calendar,True
+no_annual,with,2023,Temperature (°C)_mean,0.00885709931163,weather,False
+no_annual,with,2023,Temperature (°C)_max,0.00686327457036,weather,False
+no_annual,with,2023,frac_autumn,0.00625201700963,calendar,True
+no_annual,with,2023,Day Ahead Price [EUR/kWh],0.00357744929799,market price,False
+no_annual,with,2023,Month,0.00283995028912,calendar,True
+no_annual,with,2023,Month,0.00242127839728,calendar,True
+no_annual,with,2023,Month,0.00239815945796,calendar,True
+no_annual,with,2023,Month,0.00199121545052,calendar,True
+no_annual,with,2023,Month,0.00168709417514,calendar,True
+no_annual,with,2023,Month,0.00164409908632,calendar,True
+no_annual,with,2023,Month,0.0015838176763,calendar,True
+no_annual,with,2023,Temperature (°C)_min,0.00143774419616,weather,False
+no_annual,with,2023,Month,0.00119070112729,calendar,True
+no_annual,with,2023,Month,0.00104183427042,calendar,True
+no_annual,with,2023,Month,0.000400951413946,calendar,True
+no_annual,with,2023,Month,0.000252654389143,calendar,True
+no_annual,with,2023,Month,0.000171251902941,calendar,True
+no_annual,without,2019,prev_billing_per_day,0.4941658983,settlement record,True
+no_annual,without,2019,Prev_Periodlength (days),0.171042934808,settlement record,True
+no_annual,without,2019,prev_balanced_per_day,0.114905633136,settlement record,True
+no_annual,without,2019,prev_esq_per_day,0.0350409654303,settlement record,True
+no_annual,without,2019,profile_share,0.0287549167581,calendar,True
+no_annual,without,2019,Temperature (°C)_std,0.0280796011205,weather,False
+no_annual,without,2019,Periodlength (days),0.0218034354201,settlement record,True
+no_annual,without,2019,Temperature (°C)_mean,0.0167724958491,weather,False
+no_annual,without,2019,frac_spring,0.0166564062172,calendar,True
+no_annual,without,2019,frac_winter,0.0162861056022,calendar,True
+no_annual,without,2019,Sunshine Duration (min/day),0.0122045942032,weather,False
+no_annual,without,2019,frac_summer,0.00622718625497,calendar,True
+no_annual,without,2019,Temperature (°C)_max,0.0059106593099,weather,False
+no_annual,without,2019,frac_autumn,0.0046201231709,calendar,True
+no_annual,without,2019,Month,0.00408797306477,calendar,True
+no_annual,without,2019,Temperature (°C)_min,0.00397706439186,weather,False
+no_annual,without,2019,Month,0.00367774147403,calendar,True
+no_annual,without,2019,Day Ahead Price [EUR/kWh],0.00322649875724,market price,False
+no_annual,without,2019,Month,0.0027671720878,calendar,True
+no_annual,without,2019,Month,0.00268930592272,calendar,True
+no_annual,without,2019,Month,0.00158924471862,calendar,True
+no_annual,without,2019,Month,0.00156020316017,calendar,True
+no_annual,without,2019,Month,0.00152988827931,calendar,True
+no_annual,without,2019,Month,0.000839334784593,calendar,True
+no_annual,without,2019,Month,0.000647904946754,calendar,True
+no_annual,without,2019,Month,0.000459237733959,calendar,True
+no_annual,without,2019,Month,0.000379046486011,calendar,True
+no_annual,without,2019,Month,9.84286124222e-05,calendar,True
+no_annual,without,2020,prev_billing_per_day,0.493654861474,settlement record,True
+no_annual,without,2020,Prev_Periodlength (days),0.178097609681,settlement record,True
+no_annual,without,2020,prev_balanced_per_day,0.125749087032,settlement record,True
+no_annual,without,2020,prev_esq_per_day,0.0607193976465,settlement record,True
+no_annual,without,2020,profile_share,0.0228854835964,calendar,True
+no_annual,without,2020,Temperature (°C)_mean,0.0157361376522,weather,False
+no_annual,without,2020,Temperature (°C)_std,0.0152336406139,weather,False
+no_annual,without,2020,Periodlength (days),0.0140829524998,settlement record,True
+no_annual,without,2020,frac_spring,0.0139658536726,calendar,True
+no_annual,without,2020,Sunshine Duration (min/day),0.0124196490942,weather,False
+no_annual,without,2020,frac_winter,0.0068482814378,calendar,True
+no_annual,without,2020,frac_summer,0.00610940571161,calendar,True
+no_annual,without,2020,Day Ahead Price [EUR/kWh],0.00581057650626,market price,False
+no_annual,without,2020,Temperature (°C)_max,0.00515933214194,weather,False
+no_annual,without,2020,Month,0.00447960211933,calendar,True
+no_annual,without,2020,Month,0.00327890836227,calendar,True
+no_annual,without,2020,Month,0.00316266787212,calendar,True
+no_annual,without,2020,Month,0.00312132399732,calendar,True
+no_annual,without,2020,Temperature (°C)_min,0.00298660909118,weather,False
+no_annual,without,2020,frac_autumn,0.0017035197079,calendar,True
+no_annual,without,2020,Month,0.00125419177449,calendar,True
+no_annual,without,2020,Month,0.00124990428795,calendar,True
+no_annual,without,2020,Month,0.000897971930053,calendar,True
+no_annual,without,2020,Month,0.000526764680109,calendar,True
+no_annual,without,2020,Month,0.000409960627411,calendar,True
+no_annual,without,2020,Month,0.000276969945914,calendar,True
+no_annual,without,2020,Month,0.000113449622157,calendar,True
+no_annual,without,2020,Month,6.58872218951e-05,calendar,True
+no_annual,without,2021,prev_billing_per_day,0.489346431984,settlement record,True
+no_annual,without,2021,Prev_Periodlength (days),0.183401397864,settlement record,True
+no_annual,without,2021,prev_balanced_per_day,0.119627582925,settlement record,True
+no_annual,without,2021,prev_esq_per_day,0.0468077029413,settlement record,True
+no_annual,without,2021,profile_share,0.0267640926637,calendar,True
+no_annual,without,2021,Periodlength (days),0.0203155007489,settlement record,True
+no_annual,without,2021,Temperature (°C)_std,0.0191923471848,weather,False
+no_annual,without,2021,frac_spring,0.0186656746493,calendar,True
+no_annual,without,2021,frac_winter,0.0141329530638,calendar,True
+no_annual,without,2021,Temperature (°C)_mean,0.0109200613695,weather,False
+no_annual,without,2021,Sunshine Duration (min/day),0.00961780802802,weather,False
+no_annual,without,2021,frac_autumn,0.00670727735702,calendar,True
+no_annual,without,2021,frac_summer,0.00457768650555,calendar,True
+no_annual,without,2021,Month,0.003906227806,calendar,True
+no_annual,without,2021,Day Ahead Price [EUR/kWh],0.00374312156443,market price,False
+no_annual,without,2021,Month,0.00353830448663,calendar,True
+no_annual,without,2021,Month,0.00332409896305,calendar,True
+no_annual,without,2021,Temperature (°C)_max,0.00294642210419,weather,False
+no_annual,without,2021,Month,0.00261261475733,calendar,True
+no_annual,without,2021,Temperature (°C)_min,0.00216531327987,weather,False
+no_annual,without,2021,Month,0.00188787452953,calendar,True
+no_annual,without,2021,Month,0.00185482119538,calendar,True
+no_annual,without,2021,Month,0.00167011481343,calendar,True
+no_annual,without,2021,Month,0.000856205661436,calendar,True
+no_annual,without,2021,Month,0.000599049366693,calendar,True
+no_annual,without,2021,Month,0.000553844676361,calendar,True
+no_annual,without,2021,Month,0.000171178962631,calendar,True
+no_annual,without,2021,Month,9.42905478348e-05,calendar,True
+no_annual,without,2022,prev_billing_per_day,0.489542649982,settlement record,True
+no_annual,without,2022,Prev_Periodlength (days),0.165447240593,settlement record,True
+no_annual,without,2022,prev_balanced_per_day,0.122253965606,settlement record,True
+no_annual,without,2022,prev_esq_per_day,0.0445538331533,settlement record,True
+no_annual,without,2022,profile_share,0.0326281300924,calendar,True
+no_annual,without,2022,frac_spring,0.0255114068307,calendar,True
+no_annual,without,2022,Periodlength (days),0.0200005021554,settlement record,True
+no_annual,without,2022,Temperature (°C)_std,0.0169182276035,weather,False
+no_annual,without,2022,frac_winter,0.0148552095163,calendar,True
+no_annual,without,2022,Sunshine Duration (min/day),0.0143124899609,weather,False
+no_annual,without,2022,Temperature (°C)_mean,0.0107638168707,weather,False
+no_annual,without,2022,frac_summer,0.00796349177651,calendar,True
+no_annual,without,2022,frac_autumn,0.00623864853196,calendar,True
+no_annual,without,2022,Day Ahead Price [EUR/kWh],0.00347708763131,market price,False
+no_annual,without,2022,Month,0.00344627579487,calendar,True
+no_annual,without,2022,Month,0.00296729919301,calendar,True
+no_annual,without,2022,Month,0.00289862955186,calendar,True
+no_annual,without,2022,Month,0.00279314223011,calendar,True
+no_annual,without,2022,Month,0.00274428794365,calendar,True
+no_annual,without,2022,Month,0.00230773215529,calendar,True
+no_annual,without,2022,Month,0.0021974848901,calendar,True
+no_annual,without,2022,Temperature (°C)_max,0.00194117976751,weather,False
+no_annual,without,2022,Temperature (°C)_min,0.00190050808052,weather,False
+no_annual,without,2022,Month,0.000889685442414,calendar,True
+no_annual,without,2022,Month,0.000708347487376,calendar,True
+no_annual,without,2022,Month,0.000337706759029,calendar,True
+no_annual,without,2022,Month,0.000215345869999,calendar,True
+no_annual,without,2022,Month,0.00018567452995,calendar,True
+no_annual,without,2023,prev_billing_per_day,0.451607062474,settlement record,True
+no_annual,without,2023,Prev_Periodlength (days),0.187451433478,settlement record,True
+no_annual,without,2023,prev_balanced_per_day,0.127057981153,settlement record,True
+no_annual,without,2023,prev_esq_per_day,0.0627476887948,settlement record,True
+no_annual,without,2023,profile_share,0.0311529931032,calendar,True
+no_annual,without,2023,frac_spring,0.0233160165092,calendar,True
+no_annual,without,2023,Periodlength (days),0.0173273985884,settlement record,True
+no_annual,without,2023,Temperature (°C)_std,0.0166929858306,weather,False
+no_annual,without,2023,Sunshine Duration (min/day),0.0162651717498,weather,False
+no_annual,without,2023,frac_summer,0.0100210748979,calendar,True
+no_annual,without,2023,frac_winter,0.00867108380253,calendar,True
+no_annual,without,2023,Temperature (°C)_mean,0.00783767713523,weather,False
+no_annual,without,2023,frac_autumn,0.00687249158838,calendar,True
+no_annual,without,2023,Temperature (°C)_max,0.0057723923866,weather,False
+no_annual,without,2023,Day Ahead Price [EUR/kWh],0.00359698199396,market price,False
+no_annual,without,2023,Month,0.00319583921687,calendar,True
+no_annual,without,2023,Month,0.0029080928006,calendar,True
+no_annual,without,2023,Month,0.002622522213,calendar,True
+no_annual,without,2023,Month,0.00244547385796,calendar,True
+no_annual,without,2023,Month,0.00217394571311,calendar,True
+no_annual,without,2023,Month,0.00213760395855,calendar,True
+no_annual,without,2023,Month,0.00196854334899,calendar,True
+no_annual,without,2023,Temperature (°C)_min,0.00173789508565,weather,False
+no_annual,without,2023,Month,0.00160513758116,calendar,True
+no_annual,without,2023,Month,0.00138122173086,calendar,True
+no_annual,without,2023,Month,0.00070614662509,calendar,True
+no_annual,without,2023,Month,0.000526479746938,calendar,True
+no_annual,without,2023,Month,0.000200664635755,calendar,True

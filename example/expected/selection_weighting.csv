@@ -1,0 +1,8 @@
+Weighting,Occasions,External candidates kept,Selections,Selections with an external candidate,Median features kept,Fewest features kept,Most features kept,Same features as with all three,Which
+mutual information + permutation importance + split importance,90,4,15,3,9,9,12,15,"Temperature (°C)_mean, Temperature (°C)_std"
+mutual information + permutation importance,90,7,15,3,10,9,15,9,"Sunshine Duration (min/day), Temperature (°C)_max, Temperature (°C)_mean, Temperature (°C)_std"
+mutual information + split importance,90,7,15,3,10,9,15,9,"Sunshine Duration (min/day), Temperature (°C)_max, Temperature (°C)_mean, Temperature (°C)_std"
+permutation importance + split importance,90,5,15,5,10,9,12,8,Temperature (°C)_std
+mutual information,90,25,15,10,11,10,15,1,"Day Ahead Price [EUR/kWh], Sunshine Duration (min/day), Temperature (°C)_max, Temperature (°C)_mean, Temperature (°C)_min, Temperature (°C)_std"
+permutation importance,90,5,15,5,10,9,12,9,Temperature (°C)_std
+split importance,90,4,15,4,10,9,12,9,Temperature (°C)_std

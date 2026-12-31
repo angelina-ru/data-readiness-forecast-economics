@@ -1,0 +1,51 @@
+Context,Arm,Feature,Origin,Internal,In the internal core,Folds kept,Folds,Fold-stable,Structural
+no_annual,strict,Month,calendar,True,True,5,5,True,True
+no_annual,strict,frac_autumn,calendar,True,True,5,5,True,True
+no_annual,strict,frac_spring,calendar,True,True,5,5,True,True
+no_annual,strict,frac_summer,calendar,True,True,5,5,True,True
+no_annual,strict,frac_winter,calendar,True,True,5,5,True,True
+no_annual,strict,profile_share,calendar,True,True,5,5,True,True
+no_annual,strict,Periodlength (days),settlement record,True,True,5,5,True,True
+no_annual,strict,Prev_Periodlength (days),settlement record,True,True,5,5,True,False
+no_annual,strict,prev_billing_per_day,settlement record,True,True,5,5,True,False
+no_annual,strict,Temperature (°C)_std,weather,False,False,2,5,False,False
+no_annual,strict,Temperature (°C)_mean,weather,False,False,1,5,False,False
+no_annual,strict,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+no_annual,strict,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+no_annual,strict,Temperature (°C)_max,weather,False,False,0,5,False,False
+no_annual,strict,Temperature (°C)_min,weather,False,False,0,5,False,False
+no_annual,with,Month,calendar,True,True,5,5,True,True
+no_annual,with,frac_autumn,calendar,True,True,5,5,True,True
+no_annual,with,frac_spring,calendar,True,True,5,5,True,True
+no_annual,with,frac_summer,calendar,True,True,5,5,True,True
+no_annual,with,frac_winter,calendar,True,True,5,5,True,True
+no_annual,with,profile_share,calendar,True,True,5,5,True,True
+no_annual,with,Periodlength (days),settlement record,True,True,5,5,True,True
+no_annual,with,balanced_per_day,settlement record,True,True,5,5,True,False
+no_annual,with,prev_billing_per_day,settlement record,True,True,5,5,True,False
+no_annual,with,prev_balanced_per_day,settlement record,True,True,4,5,True,False
+no_annual,with,Prev_Periodlength (days),settlement record,True,True,3,5,True,False
+no_annual,with,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+no_annual,with,prev_esq_per_day,settlement record,True,True,0,5,False,False
+no_annual,with,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+no_annual,with,Temperature (°C)_max,weather,False,False,0,5,False,False
+no_annual,with,Temperature (°C)_mean,weather,False,False,0,5,False,False
+no_annual,with,Temperature (°C)_min,weather,False,False,0,5,False,False
+no_annual,with,Temperature (°C)_std,weather,False,False,0,5,False,False
+no_annual,without,Month,calendar,True,True,5,5,True,True
+no_annual,without,frac_autumn,calendar,True,True,5,5,True,True
+no_annual,without,frac_spring,calendar,True,True,5,5,True,True
+no_annual,without,frac_summer,calendar,True,True,5,5,True,True
+no_annual,without,frac_winter,calendar,True,True,5,5,True,True
+no_annual,without,profile_share,calendar,True,True,5,5,True,True
+no_annual,without,Periodlength (days),settlement record,True,True,5,5,True,True
+no_annual,without,Prev_Periodlength (days),settlement record,True,True,5,5,True,False
+no_annual,without,prev_billing_per_day,settlement record,True,True,5,5,True,False
+no_annual,without,prev_balanced_per_day,settlement record,True,True,1,5,False,False
+no_annual,without,prev_esq_per_day,settlement record,True,True,1,5,False,False
+no_annual,without,Temperature (°C)_std,weather,False,False,1,5,False,False
+no_annual,without,Day Ahead Price [EUR/kWh],market price,False,False,0,5,False,False
+no_annual,without,Sunshine Duration (min/day),weather,False,False,0,5,False,False
+no_annual,without,Temperature (°C)_max,weather,False,False,0,5,False,False
+no_annual,without,Temperature (°C)_mean,weather,False,False,0,5,False,False
+no_annual,without,Temperature (°C)_min,weather,False,False,0,5,False,False

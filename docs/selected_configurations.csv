@@ -1,0 +1,360 @@
+Variant,Scheme,Stage,Arm,Model,Held-out year,Boosting rounds,Hyperparameters
+absolute_error,loyo,1,strict,LGBM,2019,2996,colsample_bytree=0.9477758768222146; learning_rate=0.01788417042167647; min_child_samples=20; num_leaves=15; reg_alpha=0.0023530647938874412; reg_lambda=1.0888223639214623; subsample=0.6438462759213884; subsample_freq=1
+absolute_error,loyo,1,strict,LGBM,2020,2994,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+absolute_error,loyo,1,strict,LGBM,2021,2988,colsample_bytree=0.7002164823432266; learning_rate=0.031072415225888238; min_child_samples=50; num_leaves=31; reg_alpha=0.0074382849517137355; reg_lambda=2.1698977294236604e-06; subsample=0.8236635432993331; subsample_freq=1
+absolute_error,loyo,1,strict,LGBM,2022,3000,colsample_bytree=0.8761114560291625; learning_rate=0.018534257536553606; min_child_samples=50; num_leaves=31; reg_alpha=0.010123069850155333; reg_lambda=1.1914582787760934; subsample=0.7520865154276584; subsample_freq=1
+absolute_error,loyo,1,strict,LGBM,2023,2085,colsample_bytree=0.7469724202454415; learning_rate=0.026563836660691027; min_child_samples=50; num_leaves=127; reg_alpha=0.0014758181583630525; reg_lambda=2.458326167685909e-07; subsample=0.6394909011196404; subsample_freq=1
+absolute_error,loyo,1,with,LGBM,2019,1876,colsample_bytree=0.9099340874560128; learning_rate=0.03387990057950551; min_child_samples=50; num_leaves=127; reg_alpha=0.0003912978388727771; reg_lambda=0.36750078165670325; subsample=0.6131020585616075; subsample_freq=1
+absolute_error,loyo,1,with,LGBM,2020,1624,colsample_bytree=0.9892992695351301; learning_rate=0.04973189104681895; min_child_samples=50; num_leaves=63; reg_alpha=0.012284979720715093; reg_lambda=2.876865906078292e-06; subsample=0.8864053473785604; subsample_freq=1
+absolute_error,loyo,1,with,LGBM,2021,2976,colsample_bytree=0.958604419267459; learning_rate=0.013092572071535764; min_child_samples=50; num_leaves=127; reg_alpha=1.2616473680846139e-08; reg_lambda=0.0010176267606686992; subsample=0.7669925323257499; subsample_freq=1
+absolute_error,loyo,1,with,LGBM,2022,2997,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+absolute_error,loyo,1,with,LGBM,2023,2675,colsample_bytree=0.7469724202454415; learning_rate=0.026563836660691027; min_child_samples=50; num_leaves=127; reg_alpha=0.0014758181583630525; reg_lambda=2.458326167685909e-07; subsample=0.6394909011196404; subsample_freq=1
+absolute_error,loyo,1,without,LGBM,2019,2999,colsample_bytree=0.9477758768222146; learning_rate=0.01788417042167647; min_child_samples=20; num_leaves=15; reg_alpha=0.0023530647938874412; reg_lambda=1.0888223639214623; subsample=0.6438462759213884; subsample_freq=1
+absolute_error,loyo,1,without,LGBM,2020,3000,colsample_bytree=0.9079399876880896; learning_rate=0.02537766578111219; min_child_samples=20; num_leaves=15; reg_alpha=1.0969970227448317e-06; reg_lambda=0.005655414879017076; subsample=0.6605816382102744; subsample_freq=1
+absolute_error,loyo,1,without,LGBM,2021,3000,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383484; subsample=0.8450446521925596; subsample_freq=1
+absolute_error,loyo,1,without,LGBM,2022,3000,colsample_bytree=0.8761114560291625; learning_rate=0.018534257536553606; min_child_samples=50; num_leaves=31; reg_alpha=0.010123069850155333; reg_lambda=1.1914582787760934; subsample=0.7520865154276584; subsample_freq=1
+absolute_error,loyo,1,without,LGBM,2023,2999,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+degree_days,loyo,1,strict,DNN,2019,,dropout=0.0; hidden_layers=2; learning_rate=0.00012994703280875888; units=128
+degree_days,loyo,1,strict,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+degree_days,loyo,1,strict,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+degree_days,loyo,1,strict,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+degree_days,loyo,1,strict,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+degree_days,loyo,1,strict,LGBM,2019,2993,colsample_bytree=0.8714480696440459; learning_rate=0.010623407320871822; min_child_samples=20; num_leaves=31; reg_alpha=1.8022016465829243e-08; reg_lambda=5.754041151996286e-06; subsample=0.8692918616479661; subsample_freq=1
+degree_days,loyo,1,strict,LGBM,2020,1024,colsample_bytree=0.8386298128873957; learning_rate=0.10338805207765463; min_child_samples=20; num_leaves=15; reg_alpha=1.3032670887070414; reg_lambda=1.3527370092885798e-08; subsample=0.8933489261320264; subsample_freq=1
+degree_days,loyo,1,strict,LGBM,2021,1816,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+degree_days,loyo,1,strict,LGBM,2022,2395,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+degree_days,loyo,1,strict,LGBM,2023,3000,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+degree_days,loyo,1,strict,RF,2019,,max_depth=12; max_features=0.7; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,strict,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+degree_days,loyo,1,strict,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,with,DNN,2019,,dropout=0.0; hidden_layers=2; learning_rate=0.00012994703280875888; units=128
+degree_days,loyo,1,with,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+degree_days,loyo,1,with,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+degree_days,loyo,1,with,DNN,2022,,dropout=0.0; hidden_layers=1; learning_rate=0.00019772118728136735; units=128
+degree_days,loyo,1,with,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+degree_days,loyo,1,with,LGBM,2019,2993,colsample_bytree=0.8714480696440459; learning_rate=0.010623407320871822; min_child_samples=20; num_leaves=31; reg_alpha=1.8022016465829243e-08; reg_lambda=5.754041151996286e-06; subsample=0.8692918616479661; subsample_freq=1
+degree_days,loyo,1,with,LGBM,2020,2970,colsample_bytree=0.5956354465135774; learning_rate=0.019737552589265833; min_child_samples=20; num_leaves=31; reg_alpha=6.411763001334253e-05; reg_lambda=1.4809008385729304e-05; subsample=0.9695508614661383; subsample_freq=1
+degree_days,loyo,1,with,LGBM,2021,852,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+degree_days,loyo,1,with,LGBM,2022,2756,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+degree_days,loyo,1,with,LGBM,2023,630,colsample_bytree=0.7469724202454415; learning_rate=0.026563836660691027; min_child_samples=50; num_leaves=127; reg_alpha=0.0014758181583630525; reg_lambda=2.458326167685909e-07; subsample=0.6394909011196404; subsample_freq=1
+degree_days,loyo,1,with,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+degree_days,loyo,1,with,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,with,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+degree_days,loyo,1,with,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,without,DNN,2019,,dropout=0.0; hidden_layers=2; learning_rate=0.00012994703280875888; units=128
+degree_days,loyo,1,without,DNN,2020,,dropout=0.2; hidden_layers=1; learning_rate=0.0006329779171558011; units=128
+degree_days,loyo,1,without,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+degree_days,loyo,1,without,DNN,2022,,dropout=0.0; hidden_layers=1; learning_rate=0.00019772118728136735; units=128
+degree_days,loyo,1,without,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+degree_days,loyo,1,without,LGBM,2019,3000,colsample_bytree=0.8714480696440459; learning_rate=0.010623407320871822; min_child_samples=20; num_leaves=31; reg_alpha=1.8022016465829243e-08; reg_lambda=5.754041151996286e-06; subsample=0.8692918616479661; subsample_freq=1
+degree_days,loyo,1,without,LGBM,2020,1524,colsample_bytree=0.6738473944138973; learning_rate=0.030844655392987048; min_child_samples=200; num_leaves=31; reg_alpha=5.874976132282788e-07; reg_lambda=0.7987014037413561; subsample=0.7993680823814757; subsample_freq=1
+degree_days,loyo,1,without,LGBM,2021,2226,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+degree_days,loyo,1,without,LGBM,2022,2640,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+degree_days,loyo,1,without,LGBM,2023,2996,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+degree_days,loyo,1,without,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+degree_days,loyo,1,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,without,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+degree_days,loyo,1,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+degree_days,loyo,1,without,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,strict,DNN,2019,,dropout=0.0; hidden_layers=1; learning_rate=0.0019789992806633102; units=128
+full_period,loyo,1,strict,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+full_period,loyo,1,strict,DNN,2021,,dropout=0.0; hidden_layers=4; learning_rate=0.00020299080168387272; units=64
+full_period,loyo,1,strict,DNN,2022,,dropout=0.1; hidden_layers=2; learning_rate=0.0007446252899530686; units=64
+full_period,loyo,1,strict,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.004481922435841283; units=256
+full_period,loyo,1,strict,LGBM,2019,547,colsample_bytree=0.592868831667243; learning_rate=0.050541924454748054; min_child_samples=20; num_leaves=63; reg_alpha=1.4715731796494972e-08; reg_lambda=2.018448627404247e-06; subsample=0.818568303484896; subsample_freq=1
+full_period,loyo,1,strict,LGBM,2020,2995,colsample_bytree=0.5956354465135774; learning_rate=0.019737552589265833; min_child_samples=20; num_leaves=31; reg_alpha=6.411763001334253e-05; reg_lambda=1.4809008385729304e-05; subsample=0.9695508614661383; subsample_freq=1
+full_period,loyo,1,strict,LGBM,2021,646,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+full_period,loyo,1,strict,LGBM,2022,2134,colsample_bytree=0.6873656770791382; learning_rate=0.02276177881594995; min_child_samples=20; num_leaves=31; reg_alpha=0.24805649245288458; reg_lambda=0.16113243254160142; subsample=0.767892041671253; subsample_freq=1
+full_period,loyo,1,strict,LGBM,2023,686,colsample_bytree=0.6642729637330853; learning_rate=0.02069204518819199; min_child_samples=100; num_leaves=127; reg_alpha=3.8367381466208903e-07; reg_lambda=1.8649081495802423e-05; subsample=0.8072064882481265; subsample_freq=1
+full_period,loyo,1,strict,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,1,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,strict,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,1,strict,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,with,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+full_period,loyo,1,with,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.0008458492051296486; units=256
+full_period,loyo,1,with,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+full_period,loyo,1,with,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.003180524949628224; units=128
+full_period,loyo,1,with,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+full_period,loyo,1,with,LGBM,2019,2999,colsample_bytree=0.8714480696440459; learning_rate=0.010623407320871822; min_child_samples=20; num_leaves=31; reg_alpha=1.8022016465829243e-08; reg_lambda=5.754041151996286e-06; subsample=0.8692918616479661; subsample_freq=1
+full_period,loyo,1,with,LGBM,2020,572,colsample_bytree=0.7379589556123516; learning_rate=0.02164042967005209; min_child_samples=100; num_leaves=255; reg_alpha=0.16605901033804107; reg_lambda=6.563949791974698e-08; subsample=0.9248803911243456; subsample_freq=1
+full_period,loyo,1,with,LGBM,2021,1042,colsample_bytree=0.958604419267459; learning_rate=0.013092572071535764; min_child_samples=50; num_leaves=127; reg_alpha=1.2616473680846139e-08; reg_lambda=0.0010176267606686992; subsample=0.7669925323257499; subsample_freq=1
+full_period,loyo,1,with,LGBM,2022,1961,colsample_bytree=0.8761114560291625; learning_rate=0.018534257536553606; min_child_samples=50; num_leaves=31; reg_alpha=0.010123069850155333; reg_lambda=1.1914582787760934; subsample=0.7520865154276584; subsample_freq=1
+full_period,loyo,1,with,LGBM,2023,2999,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+full_period,loyo,1,with,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,1,with,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,with,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,1,with,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,without,DNN,2019,,dropout=0.0; hidden_layers=1; learning_rate=0.0019789992806633102; units=128
+full_period,loyo,1,without,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+full_period,loyo,1,without,DNN,2021,,dropout=0.0; hidden_layers=4; learning_rate=0.00020299080168387272; units=64
+full_period,loyo,1,without,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+full_period,loyo,1,without,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.004481922435841283; units=256
+full_period,loyo,1,without,LGBM,2019,896,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+full_period,loyo,1,without,LGBM,2020,539,colsample_bytree=0.7379589556123516; learning_rate=0.02164042967005209; min_child_samples=100; num_leaves=255; reg_alpha=0.16605901033804107; reg_lambda=6.563949791974698e-08; subsample=0.9248803911243456; subsample_freq=1
+full_period,loyo,1,without,LGBM,2021,993,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+full_period,loyo,1,without,LGBM,2022,2634,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+full_period,loyo,1,without,LGBM,2023,976,colsample_bytree=0.6642729637330853; learning_rate=0.02069204518819199; min_child_samples=100; num_leaves=127; reg_alpha=3.8367381466208903e-07; reg_lambda=1.8649081495802423e-05; subsample=0.8072064882481265; subsample_freq=1
+full_period,loyo,1,without,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,1,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,1,without,RF,2021,,max_depth=20; max_features=0.3; max_samples=0.3; min_samples_leaf=1
+full_period,loyo,1,without,RF,2022,,max_depth=20; max_features=0.3; max_samples=0.3; min_samples_leaf=1
+full_period,loyo,1,without,RF,2023,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=1
+full_period,loyo,2,strict,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+full_period,loyo,2,strict,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+full_period,loyo,2,strict,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+full_period,loyo,2,strict,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+full_period,loyo,2,strict,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.004481922435841283; units=256
+full_period,loyo,2,strict,LGBM,2019,1405,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+full_period,loyo,2,strict,LGBM,2020,2993,colsample_bytree=0.5956354465135774; learning_rate=0.019737552589265833; min_child_samples=20; num_leaves=31; reg_alpha=6.411763001334253e-05; reg_lambda=1.4809008385729304e-05; subsample=0.9695508614661383; subsample_freq=1
+full_period,loyo,2,strict,LGBM,2021,2935,colsample_bytree=0.5154982954347496; learning_rate=0.01855301490184182; min_child_samples=50; num_leaves=127; reg_alpha=3.114537492888585; reg_lambda=1.3533167151405885e-07; subsample=0.9627910416894855; subsample_freq=1
+full_period,loyo,2,strict,LGBM,2022,2978,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+full_period,loyo,2,strict,LGBM,2023,1024,colsample_bytree=0.6642729637330853; learning_rate=0.02069204518819199; min_child_samples=100; num_leaves=127; reg_alpha=3.8367381466208903e-07; reg_lambda=1.8649081495802423e-05; subsample=0.8072064882481265; subsample_freq=1
+full_period,loyo,2,strict,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,strict,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,strict,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,with,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+full_period,loyo,2,with,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.0008458492051296486; units=256
+full_period,loyo,2,with,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+full_period,loyo,2,with,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+full_period,loyo,2,with,DNN,2023,,dropout=0.3; hidden_layers=1; learning_rate=0.009238001462810286; units=128
+full_period,loyo,2,with,LGBM,2019,1064,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+full_period,loyo,2,with,LGBM,2020,1796,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+full_period,loyo,2,with,LGBM,2021,1431,colsample_bytree=0.958604419267459; learning_rate=0.013092572071535764; min_child_samples=50; num_leaves=127; reg_alpha=1.2616473680846139e-08; reg_lambda=0.0010176267606686992; subsample=0.7669925323257499; subsample_freq=1
+full_period,loyo,2,with,LGBM,2022,2999,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+full_period,loyo,2,with,LGBM,2023,868,colsample_bytree=0.7469724202454415; learning_rate=0.026563836660691027; min_child_samples=50; num_leaves=127; reg_alpha=0.0014758181583630525; reg_lambda=2.458326167685909e-07; subsample=0.6394909011196404; subsample_freq=1
+full_period,loyo,2,with,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,with,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,with,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,with,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+full_period,loyo,2,without,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+full_period,loyo,2,without,DNN,2020,,dropout=0.0; hidden_layers=1; learning_rate=0.00041010997722371723; units=256
+full_period,loyo,2,without,DNN,2021,,dropout=0.0; hidden_layers=2; learning_rate=0.00017841119374998511; units=256
+full_period,loyo,2,without,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+full_period,loyo,2,without,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+full_period,loyo,2,without,LGBM,2019,964,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+full_period,loyo,2,without,LGBM,2020,694,colsample_bytree=0.7379589556123516; learning_rate=0.02164042967005209; min_child_samples=100; num_leaves=255; reg_alpha=0.16605901033804107; reg_lambda=6.563949791974698e-08; subsample=0.9248803911243456; subsample_freq=1
+full_period,loyo,2,without,LGBM,2021,1474,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+full_period,loyo,2,without,LGBM,2022,1031,colsample_bytree=0.5024498240946335; learning_rate=0.021270805266973693; min_child_samples=20; num_leaves=127; reg_alpha=0.0050853666814676245; reg_lambda=0.0017726929897583156; subsample=0.8732312676804519; subsample_freq=1
+full_period,loyo,2,without,LGBM,2023,1232,colsample_bytree=0.6642729637330853; learning_rate=0.02069204518819199; min_child_samples=100; num_leaves=127; reg_alpha=3.8367381466208903e-07; reg_lambda=1.8649081495802423e-05; subsample=0.8072064882481265; subsample_freq=1
+full_period,loyo,2,without,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,without,RF,2020,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=1
+full_period,loyo,2,without,RF,2021,,max_depth=None; max_features=sqrt; max_samples=1.0; min_samples_leaf=1
+full_period,loyo,2,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+full_period,loyo,2,without,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,strict,DNN,2020,,dropout=0.0; hidden_layers=1; learning_rate=0.0006889665426396425; units=256
+main,expanding,1,strict,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+main,expanding,1,strict,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.003180524949628224; units=128
+main,expanding,1,strict,LGBM,2020,1305,colsample_bytree=0.5956354465135774; learning_rate=0.019737552589265833; min_child_samples=20; num_leaves=31; reg_alpha=6.411763001334253e-05; reg_lambda=1.4809008385729304e-05; subsample=0.9695508614661383; subsample_freq=1
+main,expanding,1,strict,LGBM,2021,1340,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,expanding,1,strict,LGBM,2022,1754,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,1,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,strict,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,expanding,1,with,DNN,2020,,dropout=0.0; hidden_layers=1; learning_rate=0.0006889665426396425; units=256
+main,expanding,1,with,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+main,expanding,1,with,DNN,2022,,dropout=0.0; hidden_layers=1; learning_rate=0.00019772118728136735; units=128
+main,expanding,1,with,LGBM,2020,764,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+main,expanding,1,with,LGBM,2021,653,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+main,expanding,1,with,LGBM,2022,1988,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,1,with,RF,2020,,max_depth=None; max_features=0.5; max_samples=0.3; min_samples_leaf=1
+main,expanding,1,with,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,expanding,1,without,DNN,2020,,dropout=0.3; hidden_layers=1; learning_rate=0.0032074247177960075; units=256
+main,expanding,1,without,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+main,expanding,1,without,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+main,expanding,1,without,LGBM,2020,2667,colsample_bytree=0.6496918526770641; learning_rate=0.01036411444015104; min_child_samples=20; num_leaves=15; reg_alpha=0.03130948033714112; reg_lambda=8.469886068413472e-07; subsample=0.7441102646425319; subsample_freq=1
+main,expanding,1,without,LGBM,2021,1196,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,expanding,1,without,LGBM,2022,1683,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,1,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,without,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,1,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,expanding,2,strict,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+main,expanding,2,strict,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+main,expanding,2,strict,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+main,expanding,2,strict,LGBM,2020,2894,colsample_bytree=0.6496918526770641; learning_rate=0.01036411444015104; min_child_samples=20; num_leaves=15; reg_alpha=0.03130948033714112; reg_lambda=8.469886068413472e-07; subsample=0.7441102646425319; subsample_freq=1
+main,expanding,2,strict,LGBM,2021,1672,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,expanding,2,strict,LGBM,2022,3000,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,2,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,2,strict,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,2,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,expanding,2,with,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.005835939705642752; units=256
+main,expanding,2,with,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+main,expanding,2,with,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+main,expanding,2,with,LGBM,2020,909,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+main,expanding,2,with,LGBM,2021,797,colsample_bytree=0.7728529497118721; learning_rate=0.04488394501521806; min_child_samples=20; num_leaves=31; reg_alpha=1.1268682572293432e-05; reg_lambda=0.0007537578854724838; subsample=0.8595254182045846; subsample_freq=1
+main,expanding,2,with,LGBM,2022,2638,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,2,with,RF,2020,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=1
+main,expanding,2,with,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,2,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,expanding,2,without,DNN,2020,,dropout=0.3; hidden_layers=1; learning_rate=0.0032074247177960075; units=256
+main,expanding,2,without,DNN,2021,,dropout=0.4; hidden_layers=1; learning_rate=0.007814978706378485; units=256
+main,expanding,2,without,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+main,expanding,2,without,LGBM,2020,638,colsample_bytree=0.8386298128873957; learning_rate=0.10338805207765463; min_child_samples=20; num_leaves=15; reg_alpha=1.3032670887070414; reg_lambda=1.3527370092885798e-08; subsample=0.8933489261320264; subsample_freq=1
+main,expanding,2,without,LGBM,2021,1477,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,expanding,2,without,LGBM,2022,2583,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,expanding,2,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,2,without,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,expanding,2,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,loyo,1,strict,DNN,2019,,dropout=0.0; hidden_layers=2; learning_rate=0.00012994703280875888; units=128
+main,loyo,1,strict,DNN,2020,,dropout=0.1; hidden_layers=2; learning_rate=0.002724484035442528; units=256
+main,loyo,1,strict,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+main,loyo,1,strict,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+main,loyo,1,strict,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.0004424830284976857; units=32
+main,loyo,1,strict,LGBM,2019,1021,colsample_bytree=0.9179183232964576; learning_rate=0.020964230581527826; min_child_samples=100; num_leaves=63; reg_alpha=5.9179311931934084e-08; reg_lambda=4.0968793151995455e-05; subsample=0.6378906278929771; subsample_freq=1
+main,loyo,1,strict,LGBM,2020,1033,colsample_bytree=0.8386298128873957; learning_rate=0.10338805207765463; min_child_samples=20; num_leaves=15; reg_alpha=1.3032670887070414; reg_lambda=1.3527370092885798e-08; subsample=0.8933489261320264; subsample_freq=1
+main,loyo,1,strict,LGBM,2021,1645,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,loyo,1,strict,LGBM,2022,2104,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,1,strict,LGBM,2023,2752,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,1,strict,RF,2019,,max_depth=12; max_features=0.7; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,strict,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,loyo,1,strict,RF,2023,,max_depth=12; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,loyo,1,with,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+main,loyo,1,with,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.005835939705642752; units=256
+main,loyo,1,with,DNN,2021,,dropout=0.0; hidden_layers=4; learning_rate=0.00020299080168387272; units=64
+main,loyo,1,with,DNN,2022,,dropout=0.0; hidden_layers=1; learning_rate=0.00019772118728136735; units=128
+main,loyo,1,with,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+main,loyo,1,with,DT,2019,,max_depth=16; max_features=None; min_samples_leaf=50; min_samples_split=10
+main,loyo,1,with,DT,2020,,max_depth=30; max_features=0.5; min_samples_leaf=50; min_samples_split=2
+main,loyo,1,with,DT,2021,,max_depth=30; max_features=0.7; min_samples_leaf=50; min_samples_split=200
+main,loyo,1,with,DT,2022,,max_depth=20; max_features=None; min_samples_leaf=100; min_samples_split=200
+main,loyo,1,with,DT,2023,,max_depth=None; max_features=None; min_samples_leaf=50; min_samples_split=50
+main,loyo,1,with,LGBM,2019,923,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+main,loyo,1,with,LGBM,2020,481,colsample_bytree=0.9892992695351301; learning_rate=0.04973189104681895; min_child_samples=50; num_leaves=63; reg_alpha=0.012284979720715093; reg_lambda=2.876865906078292e-06; subsample=0.8864053473785604; subsample_freq=1
+main,loyo,1,with,LGBM,2021,1072,colsample_bytree=0.958604419267459; learning_rate=0.013092572071535764; min_child_samples=50; num_leaves=127; reg_alpha=1.2616473680846139e-08; reg_lambda=0.0010176267606686992; subsample=0.7669925323257499; subsample_freq=1
+main,loyo,1,with,LGBM,2022,2034,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,1,with,LGBM,2023,2887,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,1,with,LR,2019,,alpha=0.08875536558298883
+main,loyo,1,with,LR,2020,,alpha=0.12194632952336196
+main,loyo,1,with,LR,2021,,alpha=0.366385222598232
+main,loyo,1,with,LR,2022,,alpha=0.11995278565739347
+main,loyo,1,with,LR,2023,,alpha=0.10807666775030572
+main,loyo,1,with,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+main,loyo,1,with,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,with,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,loyo,1,with,RF,2023,,max_depth=12; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,loyo,1,with,SVR,2019,,C=6.2316440365307635; epsilon=0.022968997572044823; gamma=auto; kernel=rbf
+main,loyo,1,with,SVR,2020,,C=3.9022590911699466; epsilon=0.024501997954727794; gamma=auto; kernel=rbf
+main,loyo,1,with,SVR,2021,,C=3.2178815616679883; epsilon=0.00889493328604479; gamma=scale; kernel=rbf
+main,loyo,1,with,SVR,2022,,C=13.942025099632712; epsilon=0.007446252899530681; gamma=auto; kernel=rbf
+main,loyo,1,with,SVR,2023,,C=3.6670095727712857; epsilon=0.027004351775946595; gamma=auto; kernel=rbf
+main,loyo,1,with,XGB,2019,1415,colsample_bytree=0.7999388793949296; learning_rate=0.021523458824639727; max_depth=6; min_child_weight=29.31934351089964; reg_alpha=0.467789580557085; reg_lambda=3.948897570788635e-06; subsample=0.6048770919380174
+main,loyo,1,with,XGB,2020,2306,colsample_bytree=0.5106149828890332; learning_rate=0.016215561522414334; max_depth=7; min_child_weight=31.102290448340504; reg_alpha=1.1241888100114525; reg_lambda=8.181464902218256e-06; subsample=0.7995388475127723
+main,loyo,1,with,XGB,2021,1927,colsample_bytree=0.588958007176239; learning_rate=0.015079492077008856; max_depth=7; min_child_weight=3.3052835762189647; reg_alpha=0.0010775308779263821; reg_lambda=0.08384400449276472; subsample=0.7680475299312715
+main,loyo,1,with,XGB,2022,1543,colsample_bytree=0.7462013178940535; learning_rate=0.012590507638430452; max_depth=8; min_child_weight=46.32539285394022; reg_alpha=6.287125592169901e-08; reg_lambda=6.929563698619577e-08; subsample=0.9551925166634025
+main,loyo,1,with,XGB,2023,2662,colsample_bytree=0.839077100701817; learning_rate=0.020691844914893162; max_depth=6; min_child_weight=1.5318993429609005; reg_alpha=2.2967313863851877; reg_lambda=2.7402275536828e-08; subsample=0.9184531038516176
+main,loyo,1,with,kNN,2019,,n_neighbors=20; p=2; weights=distance
+main,loyo,1,with,kNN,2020,,n_neighbors=20; p=2; weights=distance
+main,loyo,1,with,kNN,2021,,n_neighbors=20; p=2; weights=distance
+main,loyo,1,with,kNN,2022,,n_neighbors=20; p=2; weights=distance
+main,loyo,1,with,kNN,2023,,n_neighbors=20; p=2; weights=distance
+main,loyo,1,without,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+main,loyo,1,without,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.0008458492051296486; units=256
+main,loyo,1,without,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+main,loyo,1,without,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.003180524949628224; units=128
+main,loyo,1,without,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+main,loyo,1,without,LGBM,2019,948,colsample_bytree=0.9179183232964576; learning_rate=0.020964230581527826; min_child_samples=100; num_leaves=63; reg_alpha=5.9179311931934084e-08; reg_lambda=4.0968793151995455e-05; subsample=0.6378906278929771; subsample_freq=1
+main,loyo,1,without,LGBM,2020,1630,colsample_bytree=0.6738473944138973; learning_rate=0.030844655392987048; min_child_samples=200; num_leaves=31; reg_alpha=5.874976132282788e-07; reg_lambda=0.7987014037413561; subsample=0.7993680823814757; subsample_freq=1
+main,loyo,1,without,LGBM,2021,2359,colsample_bytree=0.7829925222423151; learning_rate=0.019476643162079834; min_child_samples=50; num_leaves=31; reg_alpha=0.030241453354619773; reg_lambda=0.8207447614383483; subsample=0.8450446521925596; subsample_freq=1
+main,loyo,1,without,LGBM,2022,2012,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,1,without,LGBM,2023,2482,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,1,without,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+main,loyo,1,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,without,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,1,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,loyo,1,without,RF,2023,,max_depth=30; max_features=0.7; max_samples=0.3; min_samples_leaf=5
+main,loyo,2,strict,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+main,loyo,2,strict,DNN,2020,,dropout=0.3; hidden_layers=2; learning_rate=0.0003881213400661439; units=128
+main,loyo,2,strict,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+main,loyo,2,strict,DNN,2022,,dropout=0.0; hidden_layers=1; learning_rate=0.00019772118728136735; units=128
+main,loyo,2,strict,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.0004424830284976857; units=32
+main,loyo,2,strict,LGBM,2019,3000,colsample_bytree=0.8714480696440459; learning_rate=0.010623407320871822; min_child_samples=20; num_leaves=31; reg_alpha=1.8022016465829243e-08; reg_lambda=5.754041151996286e-06; subsample=0.8692918616479661; subsample_freq=1
+main,loyo,2,strict,LGBM,2020,1030,colsample_bytree=0.8386298128873957; learning_rate=0.10338805207765463; min_child_samples=20; num_leaves=15; reg_alpha=1.3032670887070414; reg_lambda=1.3527370092885798e-08; subsample=0.8933489261320264; subsample_freq=1
+main,loyo,2,strict,LGBM,2021,2550,colsample_bytree=0.5154982954347496; learning_rate=0.01855301490184182; min_child_samples=50; num_leaves=127; reg_alpha=3.114537492888585; reg_lambda=1.3533167151405885e-07; subsample=0.9627910416894855; subsample_freq=1
+main,loyo,2,strict,LGBM,2022,2871,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,2,strict,LGBM,2023,2994,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,2,strict,RF,2019,,max_depth=12; max_features=0.7; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,strict,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,strict,RF,2021,,max_depth=None; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,strict,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,loyo,2,strict,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,with,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+main,loyo,2,with,DNN,2020,,dropout=0.3; hidden_layers=1; learning_rate=0.0032074247177960075; units=256
+main,loyo,2,with,DNN,2021,,dropout=0.1; hidden_layers=1; learning_rate=0.0008314515681600103; units=128
+main,loyo,2,with,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.003180524949628224; units=128
+main,loyo,2,with,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0002820364963042298; units=256
+main,loyo,2,with,DT,2019,,max_depth=30; max_features=None; min_samples_leaf=50; min_samples_split=50
+main,loyo,2,with,DT,2020,,max_depth=12; max_features=0.7; min_samples_leaf=100; min_samples_split=10
+main,loyo,2,with,DT,2021,,max_depth=30; max_features=0.7; min_samples_leaf=50; min_samples_split=200
+main,loyo,2,with,DT,2022,,max_depth=20; max_features=None; min_samples_leaf=100; min_samples_split=200
+main,loyo,2,with,DT,2023,,max_depth=None; max_features=None; min_samples_leaf=50; min_samples_split=50
+main,loyo,2,with,LGBM,2019,1273,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+main,loyo,2,with,LGBM,2020,2460,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+main,loyo,2,with,LGBM,2021,1261,colsample_bytree=0.958604419267459; learning_rate=0.013092572071535764; min_child_samples=50; num_leaves=127; reg_alpha=1.2616473680846139e-08; reg_lambda=0.0010176267606686992; subsample=0.7669925323257499; subsample_freq=1
+main,loyo,2,with,LGBM,2022,2933,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,2,with,LGBM,2023,2997,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,2,with,LR,2019,,alpha=0.14210228114209322
+main,loyo,2,with,LR,2020,,alpha=0.12194632952336196
+main,loyo,2,with,LR,2021,,alpha=0.366385222598232
+main,loyo,2,with,LR,2022,,alpha=0.19442666900176453
+main,loyo,2,with,LR,2023,,alpha=0.10807666775030572
+main,loyo,2,with,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+main,loyo,2,with,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,with,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+main,loyo,2,with,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,with,SVR,2019,,C=6.2316440365307635; epsilon=0.022968997572044823; gamma=auto; kernel=rbf
+main,loyo,2,with,SVR,2020,,C=3.9022590911699466; epsilon=0.024501997954727794; gamma=auto; kernel=rbf
+main,loyo,2,with,SVR,2021,,C=2.239422063538769; epsilon=0.018226944197999133; gamma=auto; kernel=rbf
+main,loyo,2,with,SVR,2022,,C=13.942025099632712; epsilon=0.007446252899530681; gamma=auto; kernel=rbf
+main,loyo,2,with,SVR,2023,,C=3.6670095727712857; epsilon=0.027004351775946595; gamma=auto; kernel=rbf
+main,loyo,2,with,XGB,2019,2591,colsample_bytree=0.5658160962460117; learning_rate=0.01259944230277059; max_depth=8; min_child_weight=19.70859450059079; reg_alpha=0.005477853819013332; reg_lambda=3.9877748230698675e-06; subsample=0.9473756880131972
+main,loyo,2,with,XGB,2020,2986,colsample_bytree=0.5106149828890332; learning_rate=0.016215561522414334; max_depth=7; min_child_weight=31.102290448340504; reg_alpha=1.1241888100114525; reg_lambda=8.181464902218256e-06; subsample=0.7995388475127723
+main,loyo,2,with,XGB,2021,2702,colsample_bytree=0.6274232875619907; learning_rate=0.01292630135130542; max_depth=7; min_child_weight=6.075305639593628; reg_alpha=0.00035621072497262504; reg_lambda=2.5530547231552593e-07; subsample=0.7230218466377553
+main,loyo,2,with,XGB,2022,2580,colsample_bytree=0.7462013178940535; learning_rate=0.012590507638430452; max_depth=8; min_child_weight=46.32539285394022; reg_alpha=6.287125592169901e-08; reg_lambda=6.929563698619577e-08; subsample=0.9551925166634025
+main,loyo,2,with,XGB,2023,2136,colsample_bytree=0.7706615615113163; learning_rate=0.014747649844563141; max_depth=8; min_child_weight=53.65972562477376; reg_alpha=0.003163125028898145; reg_lambda=0.0019470939405922736; subsample=0.9535665165850208
+main,loyo,2,with,kNN,2019,,n_neighbors=20; p=2; weights=distance
+main,loyo,2,with,kNN,2020,,n_neighbors=20; p=2; weights=distance
+main,loyo,2,with,kNN,2021,,n_neighbors=20; p=2; weights=distance
+main,loyo,2,with,kNN,2022,,n_neighbors=20; p=2; weights=distance
+main,loyo,2,with,kNN,2023,,n_neighbors=20; p=2; weights=distance
+main,loyo,2,without,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+main,loyo,2,without,DNN,2020,,dropout=0.2; hidden_layers=1; learning_rate=0.0006329779171558011; units=128
+main,loyo,2,without,DNN,2021,,dropout=0.0; hidden_layers=2; learning_rate=0.00017841119374998511; units=256
+main,loyo,2,without,DNN,2022,,dropout=0.0; hidden_layers=4; learning_rate=0.0002305867711968777; units=64
+main,loyo,2,without,DNN,2023,,dropout=0.4; hidden_layers=1; learning_rate=0.0004763329764057599; units=256
+main,loyo,2,without,LGBM,2019,1249,colsample_bytree=0.8799000196794304; learning_rate=0.014019926254554385; min_child_samples=100; num_leaves=255; reg_alpha=0.5228741257331636; reg_lambda=5.242910701866287e-07; subsample=0.9986317940440312; subsample_freq=1
+main,loyo,2,without,LGBM,2020,2998,colsample_bytree=0.5956354465135774; learning_rate=0.019737552589265833; min_child_samples=20; num_leaves=31; reg_alpha=6.411763001334253e-05; reg_lambda=1.4809008385729304e-05; subsample=0.9695508614661383; subsample_freq=1
+main,loyo,2,without,LGBM,2021,1109,colsample_bytree=0.7981770675347565; learning_rate=0.03909244245693406; min_child_samples=20; num_leaves=63; reg_alpha=0.00016592135160970928; reg_lambda=2.7410583876686587; subsample=0.9134432244155684; subsample_freq=1
+main,loyo,2,without,LGBM,2022,2991,colsample_bytree=0.9164547777401784; learning_rate=0.013522146118133627; min_child_samples=20; num_leaves=63; reg_alpha=0.9813673951442096; reg_lambda=0.6469053891967544; subsample=0.8302736701750701; subsample_freq=1
+main,loyo,2,without,LGBM,2023,3000,colsample_bytree=0.8606910999593775; learning_rate=0.015563300592258928; min_child_samples=100; num_leaves=31; reg_alpha=1.748954372450828e-07; reg_lambda=8.690542799465113; subsample=0.9213366405825409; subsample_freq=1
+main,loyo,2,without,RF,2019,,max_depth=None; max_features=0.3; max_samples=1.0; min_samples_leaf=5
+main,loyo,2,without,RF,2020,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,without,RF,2021,,max_depth=20; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+main,loyo,2,without,RF,2022,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=5
+main,loyo,2,without,RF,2023,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=5
+raw_target,loyo,1,with,DNN,2019,,dropout=0.4; hidden_layers=1; learning_rate=0.002140540837202403; units=256
+raw_target,loyo,1,with,DNN,2020,,dropout=0.5; hidden_layers=1; learning_rate=0.005835939705642752; units=256
+raw_target,loyo,1,with,DNN,2021,,dropout=0.0; hidden_layers=4; learning_rate=0.0057504436902606265; units=64
+raw_target,loyo,1,with,DNN,2022,,dropout=0.2; hidden_layers=1; learning_rate=0.009513333790754547; units=256
+raw_target,loyo,1,with,DNN,2023,,dropout=0.0; hidden_layers=4; learning_rate=0.0004424830284976857; units=32
+raw_target,loyo,1,with,LGBM,2019,113,colsample_bytree=0.5090363432903887; learning_rate=0.06766868727889391; min_child_samples=50; num_leaves=15; reg_alpha=0.003962707252363448; reg_lambda=0.007458449839020585; subsample=0.6425502986783221; subsample_freq=1
+raw_target,loyo,1,with,LGBM,2020,251,colsample_bytree=0.6276745997517955; learning_rate=0.01996278195347986; min_child_samples=20; num_leaves=63; reg_alpha=3.781071185106517e-05; reg_lambda=2.2962320762606826e-07; subsample=0.757743119051733; subsample_freq=1
+raw_target,loyo,1,with,LGBM,2021,277,colsample_bytree=0.9595516593349056; learning_rate=0.0126604509249175; min_child_samples=20; num_leaves=255; reg_alpha=2.0801917542976343e-07; reg_lambda=2.2430363258094937e-05; subsample=0.6762861230874802; subsample_freq=1
+raw_target,loyo,1,with,LGBM,2022,317,colsample_bytree=0.6721616489145346; learning_rate=0.012579662183334978; min_child_samples=20; num_leaves=15; reg_alpha=2.1490149832512466e-07; reg_lambda=0.02094797930022474; subsample=0.7613567713478959; subsample_freq=1
+raw_target,loyo,1,with,LGBM,2023,268,colsample_bytree=0.5577383792657388; learning_rate=0.011960452125627474; min_child_samples=20; num_leaves=255; reg_alpha=3.824469241127765e-06; reg_lambda=0.8143990360819202; subsample=0.7845464540939507; subsample_freq=1
+raw_target,loyo,1,with,RF,2019,,max_depth=12; max_features=0.7; max_samples=0.5; min_samples_leaf=5
+raw_target,loyo,1,with,RF,2020,,max_depth=30; max_features=0.5; max_samples=0.5; min_samples_leaf=1
+raw_target,loyo,1,with,RF,2021,,max_depth=12; max_features=0.5; max_samples=1.0; min_samples_leaf=1
+raw_target,loyo,1,with,RF,2022,,max_depth=20; max_features=0.5; max_samples=1.0; min_samples_leaf=5
+raw_target,loyo,1,with,RF,2023,,max_depth=20; max_features=0.5; max_samples=0.3; min_samples_leaf=1

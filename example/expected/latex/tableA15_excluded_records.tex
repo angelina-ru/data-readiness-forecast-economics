@@ -1,0 +1,22 @@
+\begin{table}[h]
+\caption{Analysed records and records without a preceding settlement period}\label{tab:excluded-records}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l rr}
+\toprule%
+Characteristic & Analysed & No preceding period \\
+\midrule
+\multicolumn{3}{l}{\textit{Consumption}} \\
+Settlement records & 1\,261 & 68 \\
+Market locations & 297 & 68 \\
+Median metered quantity (kWh) & 521 & 522 \\
+Median days the quantity refers to & 177 & 177 \\
+Median metered quantity per day (kWh) & 3.68 & 2.97 \\
+Mean metered quantity per day (kWh) & 5.10 & 5.60 \\[0.4em]
+\multicolumn{3}{l}{\textit{Error of the standard load profile}} \\
+MAE (kWh) & 216.2 & 199.4 \\
+WAPE (\%) & 23.9 & 20.0 \\
+sMAPE (\%) & 24.1 & 21.8 \\
+Volume deviation (\%) & $-0.3$ & $+2.6$ \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: Records settled in 2019 to 2023 that pass every other filter. A market location can appear in both columns, first without and later with a preceding period. Quantities refer to the part of a period in the year it ends in.}
+\end{table}

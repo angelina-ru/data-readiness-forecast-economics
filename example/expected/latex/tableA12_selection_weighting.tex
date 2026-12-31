@@ -1,0 +1,20 @@
+\begin{table}[h]
+\caption{Feature selection under other weightings of the importance criteria}\label{tab:selection-weighting}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l cc cc c}
+\toprule%
+ & \multicolumn{2}{c}{Contextual predictors} & \multicolumn{2}{c}{Predictors kept} & Same set as \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Criteria & Kept & Selections & Median & Range & with all three \\
+\midrule
+All three & 4 of 90 & 3 of 15 & 9 & 9 to 12 & 15 of 15 \\[0.4em]
+Mutual inf., Permutation & 7 of 90 & 3 of 15 & 10 & 9 to 15 & 9 of 15 \\
+Mutual inf., Split & 7 of 90 & 3 of 15 & 10 & 9 to 15 & 9 of 15 \\
+Permutation, Split & 5 of 90 & 5 of 15 & 10 & 9 to 12 & 8 of 15 \\[0.4em]
+Mutual inf. & 25 of 90 & 10 of 15 & 11 & 10 to 15 & 1 of 15 \\
+Permutation & 5 of 90 & 5 of 15 & 10 & 9 to 12 & 9 of 15 \\
+Split & 4 of 90 & 4 of 15 & 10 & 9 to 12 & 9 of 15 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: The criteria are mutual information, permutation importance and the split importance of a random forest, each named criterion with equal weight; all three together are the selection reported. One selection per arm and held-out year, 15 in all, from the primary pool; the second column counts those that kept any contextual predictor. Ranking and number of predictors are determined again for each weighting on the training years of the fold.}
+\end{table}

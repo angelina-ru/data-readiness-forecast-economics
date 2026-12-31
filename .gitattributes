@@ -1,0 +1,3 @@
+# The example data keep their bytes on every system.
+example/sources/** -text
+example/expected/** -text

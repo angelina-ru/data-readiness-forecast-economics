@@ -1,0 +1,16 @@
+Group,Statistic,Value,Unit
+Metered quantity per record,Mean,906.060195083,kWh
+Metered quantity per record,Median,521.083,kWh
+Metered quantity per record,First quartile,254.765,kWh
+Metered quantity per record,Third quartile,1100.008,kWh
+Metered quantity per record,95th percentile,2808.909,kWh
+Metered quantity per record,Maximum,11152.562,kWh
+Metered quantity per record,Ratio of mean to median,1.7388020624,
+Metered quantity per record,Total metered volume,1.142541906,GWh
+Settlement period structure,Median length,363,days
+Settlement period structure,First quartile,357,days
+Settlement period structure,Third quartile,369,days
+Settlement period structure,Periods between 350 and 380 days,87.3909595559,%
+Settlement period structure,Median periods per market location,5,
+Settlement period structure,Mean periods per market location,4.24579124579,
+Settlement period structure,Locations present in all five years,48.4848484848,%

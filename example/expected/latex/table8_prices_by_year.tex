@@ -1,0 +1,17 @@
+\begin{table}[h]
+\caption{Prices, the marginal cost of forecast volume and its robustness, by year}\label{tab:prices-by-year}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l ccc cc}
+\toprule%
+ & \multicolumn{3}{c}{Prices (EUR/kWh)} & Robustness & Mis-procurement \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-5} \cmidrule(lr){6-6}
+Year & Procurement & Settlement & $\partial C/\partial V$ & Same sign & Share (\%) \\
+\midrule
+2019 & 0.0467 & 0.0502 & $-0.0035$ & $\circ$ & \phantom{0}1.6 \\
+2020 & 0.0589 & 0.0576 & $+0.0012$ & $\circ$ & \phantom{0}1.4 \\
+2021 & 0.0609 & 0.0753 & $-0.0144$ & $\bullet$ & \phantom{0}5.5 \\
+2022 & 0.0679 & 0.2356 & $-0.1677$ & $\bullet$ & 74.9 \\
+2023 & 0.1635 & 0.1480 & $+0.0155$ & $\circ$ & 16.7 \\
+\botrule
+\end{tabular*}
+\footnotetext{Note: $\bullet$ = robust, $\circ$ = not robust. Prices are weighted by metered volume and given in EUR per kilowatt hour. The marginal cost of forecast volume is the difference between the two prices and constitutes, by construction, the entire difference between forecast scenarios in total cost. Robustness is assessed against four procurement schedules varying the weighting and the window bounds. A year counts as robust only where all four agree on the direction. The quote series carries no observation between 6 December 2021 and 2 March 2022; that interruption was bridged linearly on the daily quotes of the same instrument.}
+\end{table}

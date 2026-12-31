@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Data readiness, forecast accuracy and settlement economics: analysis code"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/angelina-ru/data-readiness-forecast-economics"
+authors:
+  - family-names: Rubow
+    given-names: Angelina
+    affiliation: "KTH Royal Institute of Technology"
+  - family-names: Sommerfeldt
+    given-names: Nelson
+    affiliation: "KTH Royal Institute of Technology"
+  - family-names: Madani
+    given-names: Hatef
+    affiliation: "KTH Royal Institute of Technology"
